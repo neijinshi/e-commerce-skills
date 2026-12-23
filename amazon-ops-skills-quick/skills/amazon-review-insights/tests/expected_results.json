@@ -1,0 +1,14 @@
+{
+  "summary": {
+    "review_count": 16,
+    "rated_count": 16,
+    "avg_rating": 2.5625,
+    "negative_count": 10,
+    "positive_count": 5,
+    "negative_rate": 0.625,
+    "positive_rate": 0.3125
+  },
+  "negative_top": {"theme": "质量/做工", "mentions": 4},
+  "positive_top": {"theme": "外观/好看", "mentions": 5},
+  "return_top": {"reason": "Too short", "records": 2, "refund": 119.96}
+}

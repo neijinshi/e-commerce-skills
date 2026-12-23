@@ -1,0 +1,6 @@
+interface:
+  display_name: "多店铺多产品分析"
+  short_description: "按店铺/产品/类目汇总经营 KPI，四象限矩阵与集中度风险，输出资源分配建议"
+  default_prompt: "帮我分析多个店铺/多个产品的经营数据，哪些该加码、哪些该优化或淘汰。"
+policy:
+  allow_implicit_invocation: true

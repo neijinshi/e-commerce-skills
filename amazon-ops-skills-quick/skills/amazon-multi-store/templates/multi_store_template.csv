@@ -1,0 +1,3 @@
+store,asin,sku,product_name,category,sales,orders,units,sessions,ad_spend,ad_sales,profit,inventory,price,currency,growth_rate
+US,B0AAA,SKU-A,Waffle Shower Curtain,Shower Curtain,32149.28,1072,1072,10691,3000,9000,9600,1600,29.99,USD,0.09
+CA,B0AAA,SKU-A,Waffle Shower Curtain,Shower Curtain,18500.00,520,520,5100,1700,4800,5100,900,34.99,CAD,0.05

@@ -1,0 +1,17 @@
+review_id,asin,sku,rating,title,body,date,verified,variant,helpful_votes
+R001,B0TEST0001,SKU-A,5,Beautiful waffle texture,"Beautiful waffle texture and easy to hang. Looks elegant in our bathroom.",2026-09-12,Y,White 72x72,4
+R002,B0TEST0001,SKU-A,1,Flimsy and torn,"Flimsy material, torn after one wash. Strong mold smell out of the package.",2026-09-20,Y,White 72x72,12
+R003,B0TEST0001,SKU-A,1,Too short,"Too short for my shower, wrong size. Had to return it.",2026-09-25,Y,White 72x72,8
+R004,B0TEST0001,SKU-A,2,Color is grey,"Color is grey not white, different than picture.",2026-09-28,N,White 72x72,3
+R005,B0TEST0001,SKU-A,1,Arrived damaged,"Arrived damaged, package was crushed and the box was torn.",2026-10-02,Y,White 72x72,5
+R006,B0TEST0001,SKU-A,5,Soft and good quality,"Soft fabric and good quality, easy to install on the rod. Love it.",2026-10-05,Y,White 72x72,6
+R007,B0TEST0001,SKU-A,3,Okay but thin,"Looks nice but the material is quite thin.",2026-10-08,N,White 72x72,1
+R008,B0TEST0001,SKU-A,5,Love the look,"Gorgeous and elegant, looks expensive. Very happy.",2026-10-10,Y,White 72x72,2
+R009,B0TEST0001,SKU-A,1,Smells terrible,"Terrible chemical smell, had to wash twice. Still smells.",2026-10-12,Y,White 72x72,7
+R010,B0TEST0001,SKU-A,2,Cheap hooks,"Hooks broke during installation, cheap plastic rings.",2026-10-15,Y,White 72x72,4
+R011,B0TEST0001,SKU-A,4,Nice,"Pretty curtain, good value for the price.",2026-10-18,Y,White 72x72,0
+R012,B0TEST0001,SKU-A,1,Disappointed,"Poor quality, fabric is rough and scratchy, not soft at all.",2026-10-20,Y,White 72x72,9
+R013,B0TEST0001,SKU-A,5,Great for hotel look,"Beautiful color and easy to hang. Perfect for our guest bath.",2026-10-22,Y,White 72x72,1
+R014,B0TEST0001,SKU-A,2,Too long,"Too long for standard shower, had to hem it.",2026-10-25,N,White 72x72,2
+R015,B0TEST0001,SKU-A,1,Mold after a month,"Mold started growing on the bottom after a month, not mildew resistant.",2026-10-28,Y,White 72x72,11
+R016,B0TEST0001,SKU-A,2,Missing rings,"Missing parts, no hooks included as described.",2026-10-30,Y,White 72x72,3

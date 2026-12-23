@@ -1,0 +1,6 @@
+interface:
+  display_name: "新品推广复盘"
+  short_description: "按天数阶段对照目标复盘新品表现：ACOS、自然单占比、评分、达标判断与下一步"
+  default_prompt: "帮我复盘这个新品上市以来的表现，对照目标看达标了没有、下一步怎么调。"
+policy:
+  allow_implicit_invocation: true

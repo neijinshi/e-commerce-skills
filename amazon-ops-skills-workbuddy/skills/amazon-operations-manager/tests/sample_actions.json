@@ -1,0 +1,9 @@
+{
+  "actions": [
+    {"id": "A1", "scenario": "广告复盘", "asin": "B0AAA", "issue": "高花费低转化", "action": "否定 5 个搜索词并把 2 个词降价 10%", "expected_impact": 320, "confidence": 0.8, "effort": 2, "urgency": 5, "source_skill": "amazon-ads-search-term-analysis", "requires_approval": false},
+    {"id": "A2", "scenario": "库存", "asin": "B0BBB", "issue": "可售库存仅 2.4 天", "action": "立即补货 800 件，确认是否空运", "expected_impact": 690, "confidence": 0.9, "effort": 1, "urgency": 5, "source_skill": "amazon-replenishment", "requires_approval": true},
+    {"id": "A3", "scenario": "Listing", "asin": "B0CCC", "issue": "标题缺关键词、图片仅 4 张", "action": "重写标题并补 3 张场景图", "expected_impact": 150, "confidence": 0.6, "effort": 3, "urgency": 3, "source_skill": "amazon-listing-audit", "requires_approval": false},
+    {"id": "A4", "scenario": "竞价", "asin": "B0AAA", "issue": "高转化词被压价", "action": "waffle shower curtain 加价 12%", "expected_impact": 80, "confidence": 0.7, "effort": 1, "urgency": 4, "source_skill": "amazon-bid-optimizer", "requires_approval": false},
+    {"id": "A5", "scenario": "新品", "asin": "B0NEW", "issue": "新品立项待评估", "action": "完成利润测算与竞品对比后立项评审", "expected_impact": 500, "confidence": 0.5, "effort": 4, "urgency": 2, "source_skill": "amazon-profit-calculator", "requires_approval": true}
+  ]
+}

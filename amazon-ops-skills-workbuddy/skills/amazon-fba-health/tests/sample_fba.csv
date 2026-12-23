@@ -1,0 +1,7 @@
+sku,asin,product_name,fba_available,inbound,reserved,unsellable,aged_181_270,aged_271_365,aged_365_plus,units_30,price,cogs,lead_time_days
+SKU-A,B0A,Waffle Shower Curtain,900,400,20,5,40,10,0,450,29.99,8.2,45
+SKU-B,B0B,Linen Shower Curtain,120,0,10,2,30,60,20,120,34.99,11.5,45
+SKU-C,B0C,Extra Long Shower Curtain,45,0,0,0,0,0,0,90,39.99,12.0,50
+SKU-D,B0D,Shower Curtain Liner Cheap,600,0,0,15,100,200,120,30,14.99,6.5,40
+SKU-E,B0E,Shower Curtain Rod,300,100,5,0,0,0,0,0,18.99,4.5,45
+SKU-F,B0F,Hotel Shower Curtain,300,150,0,0,0,0,0,150,44.99,16.0,60

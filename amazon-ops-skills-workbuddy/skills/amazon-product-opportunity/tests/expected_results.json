@@ -1,0 +1,39 @@
+{
+  "_test": {
+    "script": "product_opportunity.py",
+    "args": [
+      "--input",
+      "{HERE}/sample_opportunities.csv",
+      "--outdir",
+      "{OUT}"
+    ],
+    "json": "product_opportunity.json"
+  },
+  "checks": [
+    {
+      "path": "summary.candidate_count",
+      "value": 8
+    },
+    {
+      "path": "summary.top3.0.candidate",
+      "value": "boho shower curtain"
+    },
+    {
+      "path": "candidates.0.tier",
+      "value": "B级（值得跟进）"
+    },
+    {
+      "path": "candidates.7.tier",
+      "value": "D级（放弃）"
+    },
+    {
+      "path": "candidates.0.total_score",
+      "value": 71.3,
+      "tol": 0.05
+    },
+    {
+      "path": "summary.tier_counts.B级（值得跟进）",
+      "value": 5
+    }
+  ]
+}

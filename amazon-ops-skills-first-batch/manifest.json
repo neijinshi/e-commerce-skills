@@ -1,0 +1,307 @@
+{
+ "package": "amazon-ops-skills-first-batch",
+ "version": "2.0.0",
+ "generated_for": [
+  "Codex (Agent Skills)",
+  "WorkBuddy (Agent Skills)",
+  "Amazon Quick (Agent Skills)",
+  "领星 ERP (上传分析 + 可选只读 MCP)"
+ ],
+ "audience": "老板",
+ "automation": "上传分析（不自动改后台）",
+ "assumptions": {
+  "model": "精品",
+  "site": "美国站(默认，可按上传数据替换)",
+  "category": "家居(默认)",
+  "erp": "领星",
+  "deploy": "Codex"
+ },
+ "skill_count": 40,
+ "spec_slots_covered": "全量 40 个规格槽位（10 大模块）：第一批 12 个（含总控；3.3+3.4 由 amazon-ads-search-term-analysis 统一覆盖）+ 第二批 28 个；另含运营总控 amazon-operations-manager",
+ "batches": {
+  "first_batch": 12,
+  "second_batch": 28
+ },
+ "skills": [
+  {
+   "slug": "amazon-ads-architecture",
+   "name": "amazon-ads-architecture",
+   "description": "为产品规划亚马逊广告架构：按新品/成长/成熟阶段把月预算分配到自动、手动精准、词组/广泛、商品投放(ASIN)、品牌广告(SB)，输出广告活动清单（命名、匹配方式、初始竞价、日预算、目标、上线节奏）与竞价基准（目标 CPC）。Use when the user uploads 产品/成本/预算资料 or asks 广告架构 / 广告搭建 / 怎么开广告 / 广告预算分配 / 广告计划. Upload-and-analyze.",
+   "spec_slot": "4-17 广告架构规划",
+   "files": 14
+  },
+  {
+   "slug": "amazon-ads-review",
+   "name": "amazon-ads-review",
+   "description": "广告结构复盘：按活动做效率分层（明星/高ACOS/僵尸/潜力/未投放）、计算预算集中度、撞预算与浪费占比、结构健康分，输出重构方案（合并/拆分/暂停/新增/预算再分配）与执行动作清单。Use when the user uploads 广告活动报表 or asks 广告结构复盘 / 广告架构复盘 / 广告活动分析 / 重构广告 / 广告预算分配是否合理. Upload-and-analyze.",
+   "spec_slot": "4-22 广告结构复盘",
+   "files": 12
+  },
+  {
+   "slug": "amazon-ads-search-term-analysis",
+   "name": "amazon-ads-search-term-analysis",
+   "description": "分析亚马逊商品推广（Sponsored Products）搜索词报告，产出广告诊断报告与可执行优化清单：否定词、拓词收割、竞价调整、预算再分配。This skill should be used when the user uploads an Amazon Ads search term report (.xlsx/.csv) and asks for 广告分析 / 广告诊断 / 广告优化建议 / ACOS 优化 / 搜索词报告分析 / 否词 / 拓词 / 广告复盘, or when a task needs a search-term-level audit before changing campaigns. Works offline on the exported report.",
+   "spec_slot": "3.3 广告数据诊断 + 3.4 广告搜索词分析（复用）",
+   "files": 13
+  },
+  {
+   "slug": "amazon-anomaly-detection",
+   "name": "amazon-anomaly-detection",
+   "description": "经营异常诊断：用时序稳健统计（滚动中位数+MAD 修正 Z 分数）识别每日经营数据中销量、会话、转化率、ACOS、价格、评分、库存、退款的异常波动，估算影响金额并给可能原因与下一步诊断技能。Use when the user uploads 每日经营数据 or asks 异常诊断 / 异常检测 / 哪里出问题了 / 数据异常 / 经营异常 / 波动原因. Upload-and-analyze.",
+   "spec_slot": "4-37 经营异常诊断",
+   "files": 12
+  },
+  {
+   "slug": "amazon-aplus-planner",
+   "name": "amazon-aplus-planner",
+   "description": "策划亚马逊 A+ 品牌内容：按品牌故事、核心卖点三栏、对比表、场景、规格、口碑、认证等标准模块输出模块结构、每个模块的文案要点与英文文案草稿、素材清单和合规检查。Use when the user uploads 品牌/产品资料 or asks A+ 策划 / A+ 内容 / 品牌故事 / A+ 模块 / 详情页设计. Upload-and-analyze.",
+   "spec_slot": "4-16 A+ 品牌内容策划",
+   "files": 12
+  },
+  {
+   "slug": "amazon-bid-optimizer",
+   "name": "amazon-bid-optimizer",
+   "description": "根据关键词/投放表现与目标 ACOS（可来自 amazon-profit-calculator 的盈亏平衡/目标 ACOS），按目标 CPC = 目标 ACOS × AOV × CVR 计算建议竞价，按 ACOS 偏离给加价/降价/暂停建议，并按活动给出预算再分配，输出 Excel+Markdown。Use when the user uploads 关键词/广告表现 + 目标ACOS or asks 优化竞价 / 调预算 / 出价建议 / 最高CPC. Upload-and-analyze.",
+   "spec_slot": "3.5 广告竞价与预算优化",
+   "files": 12
+  },
+  {
+   "slug": "amazon-competition-analysis",
+   "name": "amazon-competition-analysis",
+   "description": "分析类目竞争格局：CR3/CR5/HHI、品牌份额、价格带竞争、评论与评分门槛、新进入者表现，输出竞争难度评分（0-100）与进入建议（蓝海机会/中度竞争/竞争激烈/红海）。Use when the user uploads 竞品/类目 ASIN 数据 or asks 竞争分析 / 市场竞争 / 竞争格局 / 红海还是蓝海 / 好不好进. Upload-and-analyze.",
+   "spec_slot": "4-02 市场竞争分析",
+   "files": 12
+  },
+  {
+   "slug": "amazon-competitor-analysis",
+   "name": "amazon-competitor-analysis",
+   "description": "分析竞品 ASIN 集合（或竞品数据表）：价格带、评分/评论门槛、月销份额、Top3 集中度、A+/视频/优惠券覆盖、属性/卖点对比，识别差异化机会与基础项缺口，输出 Excel 竞品矩阵+Markdown 老板简报。Use when the user uploads 竞品数据/竞品ASIN or asks 竞品分析 / 竞品调研 / 对标 / 差异化 / 竞品对比. Upload-and-analyze.",
+   "spec_slot": "3.7 竞品深度分析",
+   "files": 12
+  },
+  {
+   "slug": "amazon-competitor-monitor",
+   "name": "amazon-competitor-monitor",
+   "description": "对比两期竞品快照（当前 vs 上期），识别价格、评分、评论、BSR、月销、标题、优惠券、A+/视频等异动，按严重度排序并估算影响，输出竞品异动报告与应对建议。Use when the user uploads 两期竞品数据/快照 or asks 竞品监控 / 竞品异动 / 竞品变化 / 竞品调价 / 竞品动态. Upload-and-analyze.",
+   "spec_slot": "4-08 竞品动态监控",
+   "files": 14
+  },
+  {
+   "slug": "amazon-compliance-check",
+   "name": "amazon-compliance-check",
+   "description": "扫描亚马逊 Listing 合规风险：检测绝对化用语、医疗/功效宣称、侵权品牌词、联系方式/站外引流、促销价格信息、主图违规描述、标题/Search Terms 格式违规与缺失字段，输出风险分级、问题清单（位置/原文/规则/建议）、替换词与自查清单。Use when the user uploads Listing 文案/产品资料 or asks 合规检查 / 违规词 / 违禁词 / 侵权检查 / Listing 审核 / 下架风险. Upload-and-analyze.",
+   "spec_slot": "4-39 合规风险检查",
+   "files": 12
+  },
+  {
+   "slug": "amazon-daily-report",
+   "name": "amazon-daily-report",
+   "description": "分析亚马逊每日运营数据（销售/流量/广告/库存/退款），生成老板版每日简报：核心指标表、异常 ASIN 清单（按影响金额排序）、今日待办与建议调用的诊断技能。Use when the user uploads 每日数据 or asks 出日报 / 运营日报 / 每日简报 / 今天有什么异常 / 今天该做什么. Upload-and-analyze.",
+   "spec_slot": "3.13 运营日报分析",
+   "files": 12
+  },
+  {
+   "slug": "amazon-deal-planning",
+   "name": "amazon-deal-planning",
+   "description": "大促运营策划：按大促日期倒排 T-30 到 T+3 作战时间表，逐 SKU 测算大促备货量/缺口/最晚下单日、活动价盈亏与利润变化、预热与活动期广告预算出价策略、风险清单与监控指标。Use when the user uploads 大促/秒杀 SKU 方案 or asks 大促策划 / 大促作战计划 / Prime Day / 黑五网一 / 活动准备清单 / 备货够不够. Upload-and-analyze.",
+   "spec_slot": "4-30 大促运营策划",
+   "files": 12
+  },
+  {
+   "slug": "amazon-differentiation",
+   "name": "amazon-differentiation",
+   "description": "基于竞品属性/卖点矩阵做产品差异化分析：计算每个属性的市场渗透率与 Top 竞品渗透率，识别饱和点、空白机会、基础项缺口与自有独有卖点，输出差异化方向、定位建议与 VOC 痛点对照。Use when the user uploads 竞品属性/卖点表 or asks 差异化 / 产品差异化 / 卖点对比 / 找空白点 / 定位. Upload-and-analyze.",
+   "spec_slot": "4-07 产品差异化分析",
+   "files": 13
+  },
+  {
+   "slug": "amazon-excess-inventory",
+   "name": "amazon-excess-inventory",
+   "description": "滞销库存处理：按可售天数/库龄/动销识别滞销与冗余库存，计算资金占用与持有成本，对比「继续卖 / 降价促销 / 批量清货 / 移除弃置」的回收净额，给出推荐方案、预计回收金额与处理时间表。Use when the user uploads 库存与滞销数据 or asks 滞销 / 清库存 / 冗余库存 / 清货 / 移除 / 库龄处理. Upload-and-analyze.",
+   "spec_slot": "4-33 滞销库存处理",
+   "files": 12
+  },
+  {
+   "slug": "amazon-fba-health",
+   "name": "amazon-fba-health",
+   "description": "FBA 库存健康分析：计算可售天数 FOS、断货风险、冗余/积压、库龄（181/271/365 天）风险与长期仓储费预估、IPI 预估分，并给每个 SKU 补货/控速/降价/移除动作。Use when the user uploads FBA 库存报表 or asks 库存健康 / FBA库存 / 断货风险 / 库龄 / 长期仓储费 / IPI / 库存积压. Upload-and-analyze.",
+   "spec_slot": "4-31 FBA 库存健康分析",
+   "files": 12
+  },
+  {
+   "slug": "amazon-image-planner",
+   "name": "amazon-image-planner",
+   "description": "为主图与副图（6–8 张）做策划：按亚马逊图片合规规则输出主图要求与检查清单、每张副图的分镜（目标/画面内容/文案要点/对应关键词/合规注意），并生成拍摄设计需求单与卖点关键词映射。Use when the user uploads 产品资料 or asks 图片策划 / 主图 / 副图 / 拍摄需求 / 图片设计 / 视觉策划. Upload-and-analyze.",
+   "spec_slot": "4-15 主图副图策划",
+   "files": 13
+  },
+  {
+   "slug": "amazon-keyword-research",
+   "name": "amazon-keyword-research",
+   "description": "把多渠道关键词（前台搜索、广告报告、领星/卖家精灵导出）合并去重，按统一体系分类（核心大词/精准长尾/属性/功能/场景/人群/痛点/竞品品牌/无关/机会词），计算搜索量、相关性、竞争度、转化与ACOS评分，输出标准关键词库 Excel+Markdown。Use when the user uploads 关键词表/搜索词导出 or asks 关键词词库 / 关键词研究 / 拓词 / 关键词分类 / 关键词优先级. Upload-and-analyze.",
+   "spec_slot": "3.6 关键词词库构建",
+   "files": 13
+  },
+  {
+   "slug": "amazon-keyword-value",
+   "name": "amazon-keyword-value",
+   "description": "评估关键词价值：按需求(搜索量)、转化(CVR)、成本效率(目标CPC/实际CPC)、趋势、相关性五维打分，输出 S/A/B/C/D 优先级表、预估月点击/订单/广告成本与出价上限（目标 CPC）。Use when the user uploads 关键词表/搜索词数据 or asks 关键词价值 / 关键词优先级 / 哪些词值得投 / 关键词分析 / 出价上限. Upload-and-analyze.",
+   "spec_slot": "4-10 关键词价值分析",
+   "files": 12
+  },
+  {
+   "slug": "amazon-launch-plan",
+   "name": "amazon-launch-plan",
+   "description": "为新品的 90 天推广做计划：拆成冷启动/爬坡/放量/稳定四阶段，给出阶段目标与里程碑、分阶段广告投放与预算分配、关键词与竞价基准、90 天备货与补货节点，以及单品盈亏测算。Use when the user uploads 新品资料/成本/预算 or asks 新品推广计划 / 90天计划 / 新品怎么推 / 上新计划 / 推广节奏. Upload-and-analyze.",
+   "spec_slot": "4-23 新品推广计划",
+   "files": 12
+  },
+  {
+   "slug": "amazon-launch-review",
+   "name": "amazon-launch-review",
+   "description": "新品推广复盘：按上市天数判断所处阶段（冷启动/爬坡/放量/稳定），对照阶段目标检查日均单量、ACOS、评分、评价数、自然单占比与库存，输出达标/预警/未达标判定、阶段趋势与下一步动作。Use when the user uploads 新品每日数据 or asks 新品复盘 / 新品推广复盘 / 上新复盘 / 新品表现怎么样 / 要不要继续投. Upload-and-analyze.",
+   "spec_slot": "4-24 新品推广复盘",
+   "files": 12
+  },
+  {
+   "slug": "amazon-lifecycle",
+   "name": "amazon-lifecycle",
+   "description": "产品生命周期管理：基于多月度销量/销售额/利润趋势与上架时长，给每个 SKU 判定导入期/成长期/成熟期/衰退期/清仓淘汰，并输出分阶段经营策略（定价、广告、库存、Listing）与重点 SKU 动作。Use when the user uploads 多月度 SKU 经营数据 or asks 生命周期 / 产品阶段 / 哪些品该清仓 / 产品矩阵 / 老品怎么运营. Upload-and-analyze.",
+   "spec_slot": "4-26 产品生命周期管理",
+   "files": 12
+  },
+  {
+   "slug": "amazon-listing-audit",
+   "name": "amazon-listing-audit",
+   "description": "对现有亚马逊 Listing 做 A9 + COSMO + Alexa for Shopping 三维体检：主标题（≤75字符）/副标题（≤125字符）/完整标题（≤200）、Search Terms 字节与关键词覆盖、五点/描述/图片/视频/A+/评分/价格/违规词，并检查 COSMO 语义概念（材质/尺寸/场景/人群/功能痛点/包装/洗护/安装）覆盖与 Alexa for Shopping 智能导购问答可回答性，输出分项评分、问题清单与修改建议 Excel+Markdown。Use when the user uploads 现有 Listing/文案 or asks Listing 诊断 / 优化转化 / 文案体检 / 关键词覆盖 / COSMO / Alexa 智能导购. Upload-and-analyze.",
+   "spec_slot": "3.10 Listing 诊断优化",
+   "files": 16
+  },
+  {
+   "slug": "amazon-listing-writer",
+   "name": "amazon-listing-writer",
+   "description": "基于产品事实资料（参数、材质、尺寸、卖点、关键词）生成符合亚马逊规则的 Listing 文案：主标题（≤75字符）+ 副标题（≤125字符，拼接≤200字符）、五点（【Header】+事实）、描述、Search Terms（≤250字节），兼顾 A9 搜索词、COSMO 语义概念与 Alexa for Shopping 智能导购问答，并做敏感词/违规词/关键词覆盖检查，输出 Excel+Markdown 草稿供人工确认。Use when the user uploads 产品资料/卖点/关键词 or asks 写Listing / Listing文案 / 标题优化 / 主副标题 / 五点 / Search Terms. Upload-and-analyze; never auto-upload.",
+   "spec_slot": "3.9 Listing 文案生成",
+   "files": 13
+  },
+  {
+   "slug": "amazon-market-size",
+   "name": "amazon-market-size",
+   "description": "分析类目市场容量：月销售额/销量规模、均价与价格带分布、品牌集中度（CR3/CR5/HHI）、新品占比与增长趋势，判断市场大小、集中度与是否值得进入。Use when the user uploads 类目/竞品 ASIN 数据 or asks 市场容量 / 市场调研 / 市场规模 / 这个类目多大 / 值不值得做. Upload-and-analyze.",
+   "spec_slot": "4-01 市场容量分析",
+   "files": 12
+  },
+  {
+   "slug": "amazon-multi-store",
+   "name": "amazon-multi-store",
+   "description": "多店铺多产品经营分析：按店铺/产品/类目汇总销售、利润、利润率、ACOS、TACOS 等 KPI，做产品四象限（销售额×利润率）与集中度风险评估，输出加码/优化/测试/淘汰的资源分配建议。Use when the user uploads 多店铺/多产品经营数据 or asks 多店铺分析 / 多产品分析 / 产品矩阵 / 哪个店赚钱 / 资源怎么分配 / 经营决策看板. Upload-and-analyze.",
+   "spec_slot": "4-38 多店铺多产品分析",
+   "files": 12
+  },
+  {
+   "slug": "amazon-negative-targeting",
+   "name": "amazon-negative-targeting",
+   "description": "从搜索词报告产出否词与拓词清单：识别高点击/高花费 0 单的浪费词（否定精准/否定词组）、高 ACOS 词、可收割的出单词（拓词精准/词组 + 建议出价），做词根浪费分析与已有否定词冲突检查。Use when the user uploads 搜索词报告 or asks 否词 / 否定词 / 拓词 / 词根分析 / 广告浪费 / 否定关键词. Upload-and-analyze.",
+   "spec_slot": "4-21 广告否词拓词",
+   "files": 14
+  },
+  {
+   "slug": "amazon-operations-manager",
+   "name": "amazon-operations-manager",
+   "description": "亚马逊运营总控（唯一入口）：识别老板的自然语言诉求（销量下滑/准备上新/今天该做什么/广告复盘/利润测算/补货），编排并调用下游技能，汇总归因，输出按影响排序的行动清单与待人工确认事项。Use when the user asks 今天该做什么 / 销量下滑怎么办 / 准备上新品 / 新品上架 / 帮我安排一下 / 运营复盘, or when multiple skills are needed. Upload-and-analyze; coordinates skills, never auto-executes.",
+   "spec_slot": "3.1 运营总控",
+   "files": 13
+  },
+  {
+   "slug": "amazon-periodic-report",
+   "name": "amazon-periodic-report",
+   "description": "周报月报分析：按周或自然月汇总销售/流量/订单/广告/退款核心指标并对比上期，输出变化率、增长与下滑 Top ASIN、每日趋势，生成老板版经营复盘报告（Excel+Markdown）。Use when the user uploads 每日经营数据 or asks 周报 / 月报 / 周报月报 / 经营复盘 / 这周怎么样 / 这个月怎么样. Upload-and-analyze.",
+   "spec_slot": "4-36 周报月报",
+   "files": 12
+  },
+  {
+   "slug": "amazon-pricing-strategy",
+   "name": "amazon-pricing-strategy",
+   "description": "定价策略分析：按成本底线、目标利润率与竞品价位带计算最低价/建议价/上限价，给价格梯度利润模拟（每档售价的利润与月利润变化）、竞品价位定位与提价/维持/降价建议。Use when the user uploads 成本与竞品价格数据 or asks 定价 / 定价策略 / 卖多少钱 / 要不要降价 / 怎么涨价. Upload-and-analyze.",
+   "spec_slot": "4-28 定价策略分析",
+   "files": 12
+  },
+  {
+   "slug": "amazon-procurement",
+   "name": "amazon-procurement",
+   "description": "采购与资金规划：按库存、在途、日均销量、生产+物流交期与 MOQ 计算每个 SKU 的建议采购量、下单日、最晚下单日与采购金额，排月度付款计划（定金/尾款账期），在现金预算约束下按优先级分配并识别资金缺口。Use when the user uploads 采购/库存/销量数据 or asks 采购计划 / 采购资金 / 什么时候下单 / 下多少 / 备货资金 / 付款计划. Upload-and-analyze.",
+   "spec_slot": "4-34 采购与资金规划",
+   "files": 12
+  },
+  {
+   "slug": "amazon-product-assessment",
+   "name": "amazon-product-assessment",
+   "description": "对候选产品做立项评估：市场/竞争/利润/运营/风险五维评分（0-100），同步测算单品经济模型（广告前利润、盈亏平衡ACOS、目标利润）、首批投入与回本周期，输出立项/观察/放弃决策表。Use when the user uploads 候选产品成本与市场数据 or asks 立项评估 / 要不要做这个产品 / 能不能立项 / 新品立项. Upload-and-analyze.",
+   "spec_slot": "4-04 产品立项评估",
+   "files": 12
+  },
+  {
+   "slug": "amazon-product-opportunity",
+   "name": "amazon-product-opportunity",
+   "description": "对候选产品/关键词做选品机会评分：需求(30%)、竞争(25%)、利润(20%)、趋势(15%)、差异化空间(10%)五维打分，输出 A/B/C/D 分级排行、优劣势理由与下一步验证动作。Use when the user uploads 候选品/关键词/类目数据 or asks 选品 / 选品机会 / 选什么品 / 哪个机会大 / 机会挖掘. Upload-and-analyze.",
+   "spec_slot": "4-03 选品机会挖掘",
+   "files": 12
+  },
+  {
+   "slug": "amazon-profit-calculator",
+   "name": "amazon-profit-calculator",
+   "description": "测算亚马逊单品的真实利润：广告前利润、利润率、盈亏平衡ACOS、目标ACOS、最高CPC、保本价、最低促销价、库存资金占用与ROI，输出 Excel+Markdown 老板简报。Use when the user provides 售价/采购成本/头程/FBA费 or asks 算利润 / 利润测算 / 目标ACOS / 保本价 / 最高CPC / 这个产品能不能做, or before 广告预算/竞价/定价 decisions. Upload-and-analyze; no auto changes.",
+   "spec_slot": "3.2 产品利润测算",
+   "files": 12
+  },
+  {
+   "slug": "amazon-promotion-calc",
+   "name": "amazon-promotion-calc",
+   "description": "促销活动测算：针对 Coupon / 秒杀 / 专享折扣 / 满减等促销，计算促销价单件利润、活动期间盈亏、盈亏平衡需要多少销量增量、不同增量情景的敏感性，并给出划算/谨慎/亏本判定与活动规则建议。Use when the user uploads 促销方案/成本数据 or asks 促销测算 / 活动划不划算 / 折扣 / 促销预算 / 秒杀值不值 / 要卖多少单回本. Upload-and-analyze.",
+   "spec_slot": "4-29 促销活动测算",
+   "files": 12
+  },
+  {
+   "slug": "amazon-ranking-diagnosis",
+   "name": "amazon-ranking-diagnosis",
+   "description": "诊断关键词自然排名变化：识别掉出首页、新进首页、大幅下滑、未收录等异常，计算流量损失与优先级分，输出排名优化动作清单（查销量/转化/广告/Listing/竞品）。Use when the user uploads 关键词排名数据/排名监控导出 or asks 排名诊断 / 关键词排名 / 排名下滑 / 掉出首页 / 排名优化. Upload-and-analyze.",
+   "spec_slot": "4-12 关键词排名诊断",
+   "files": 12
+  },
+  {
+   "slug": "amazon-replenishment",
+   "name": "amazon-replenishment",
+   "description": "根据库存、在途、近7/14/30/60/90天销量、采购/物流/入仓周期、安全库存、MOQ与装箱数，计算日均销量、可售天数、预计断货日、建议补货量、建议下单日与下单金额，输出 Excel+Markdown 老板补货计划。Use when the user uploads 库存/销量数据 or asks 该补货了吗 / 补货预测 / 库存够不够 / 什么时候下单 / 补多少. Upload-and-analyze.",
+   "spec_slot": "3.12 智能补货预测",
+   "files": 12
+  },
+  {
+   "slug": "amazon-return-analysis",
+   "name": "amazon-return-analysis",
+   "description": "客诉退货分析：汇总退货原因帕累托与根因分类、SKU 退货率与退款损失、退货月度趋势、买家评论/客诉主题，生成回复话术草稿与产品/Listing/包装改进动作。Use when the user uploads 退货报表/客诉记录 or asks 退货分析 / 客诉分析 / 退货率 / 退货原因 / 退款损失 / 售后分析 / 回复话术. Upload-and-analyze.",
+   "spec_slot": "4-40 客诉退货分析",
+   "files": 16
+  },
+  {
+   "slug": "amazon-review-insights",
+   "name": "amazon-review-insights",
+   "description": "分析亚马逊 Review/评论/退货导出，提取好评卖点、差评痛点、退货原因和高频词，输出 VOC 洞察 Excel+Markdown 老板简报（含产品改良、Listing、图片、广告关键词建议）。Use when the user uploads 评论/评价/退货导出 or asks 评论分析 / Review 分析 / VOC / 用户痛点 / 差评分析 / 好评卖点. Upload-and-analyze.",
+   "spec_slot": "3.8 Review 评论分析",
+   "files": 13
+  },
+  {
+   "slug": "amazon-sales-diagnosis",
+   "name": "amazon-sales-diagnosis",
+   "description": "诊断亚马逊 ASIN 销量下滑：对比近期与基期的会话、转化率、客单价，分解销售额变化（流量/转化/客单价三效应），结合广告、价格、Buy Box、评分、竞品价格、库存信号，输出归因报告与行动清单 Excel+Markdown。Use when the user says 销量下滑 / 订单下降 / 掉销量 / 流量下跌 or uploads 每日销售数据要求归因. Upload-and-analyze.",
+   "spec_slot": "3.11 销量下滑诊断",
+   "files": 12
+  },
+  {
+   "slug": "amazon-traffic-reverse",
+   "name": "amazon-traffic-reverse",
+   "description": "竞品流量反查：解析竞品流量词报告（搜索量、流量占比、自然排名、广告排名），拆解每个竞品的流量来源结构，与自家关键词库对比找出流量缺口，输出按「流量价值×覆盖情况」分象限的 P0/P1/P2 抢词清单。Use when the user uploads 竞品流量词/反查数据 or asks 流量反查 / 竞品流量 / 抢词 / 流量机会 / 竞品靠什么词出单. Upload-and-analyze.",
+   "spec_slot": "4-11 竞品流量反查",
+   "files": 14
+  }
+ ]
+}

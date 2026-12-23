@@ -1,0 +1,55 @@
+{
+  "_test": {
+    "script": "keyword_value.py",
+    "args": [
+      "--input",
+      "{HERE}/sample_keywords.csv",
+      "--outdir",
+      "{OUT}",
+      "--target-acos",
+      "0.20"
+    ],
+    "json": "keyword_value.json"
+  },
+  "checks": [
+    {
+      "path": "summary.keyword_count",
+      "value": 8
+    },
+    {
+      "path": "summary.top_keyword",
+      "value": "hookless shower curtain"
+    },
+    {
+      "path": "summary.top_score",
+      "value": 76.0,
+      "tol": 0.1
+    },
+    {
+      "path": "summary.tier_counts.A",
+      "value": 3
+    },
+    {
+      "path": "summary.tier_counts.B",
+      "value": 3
+    },
+    {
+      "path": "summary.tier_counts.C",
+      "value": 2
+    },
+    {
+      "path": "summary.avg_target_cpc",
+      "value": 0.5418,
+      "tol": 0.001
+    },
+    {
+      "path": "keywords.0.tier_code",
+      "value": "A"
+    },
+    {
+      "path": "keywords.0.est_monthly_orders",
+      "value": 16.2,
+      "tol": 0.1
+    }
+  ]
+}

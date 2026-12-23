@@ -1,0 +1,6 @@
+sku,product_name,supplier,cogs,moq,carton_qty,lead_time_days,shipping_days,freight,fba_available,in_transit,units_30,target_days_cover,deposit_rate,payment_terms_days
+SKU-A,Waffle Shower Curtain,SupplierA,8.2,500,50,30,25,2.0,900,400,450,45,0.30,30
+SKU-B,Linen Shower Curtain,SupplierA,11.5,300,50,35,25,2.8,120,0,120,45,0.30,30
+SKU-C,Extra Long Shower Curtain,SupplierB,12.0,200,20,30,30,3.0,45,0,90,45,0.30,0
+SKU-D,Shower Curtain Liner Cheap,SupplierC,6.5,1000,100,25,25,1.5,600,0,30,30,0.20,15
+SKU-F,Hotel Shower Curtain,SupplierB,16.0,200,20,40,30,3.5,300,150,150,45,0.30,30

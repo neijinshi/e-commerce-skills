@@ -1,0 +1,6 @@
+interface:
+  display_name: "Listing 文案生成"
+  short_description: "基于产品事实生成主标题(≤75)/副标题(≤125)、五点、描述与 Search Terms"
+  default_prompt: "根据这份产品资料写一版亚马逊 Listing 文案（主标题+副标题），并做合规检查。"
+policy:
+  allow_implicit_invocation: true

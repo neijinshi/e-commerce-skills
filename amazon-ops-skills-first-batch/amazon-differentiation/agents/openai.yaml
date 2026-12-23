@@ -1,0 +1,6 @@
+interface:
+  display_name: "产品差异化分析"
+  short_description: "竞品属性渗透矩阵，找空白点/饱和点/独有卖点，输出差异化方向与定位"
+  default_prompt: "帮我分析这些竞品的属性卖点，找差异化机会和空白点。"
+policy:
+  allow_implicit_invocation: true

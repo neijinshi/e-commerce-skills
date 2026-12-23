@@ -1,0 +1,6 @@
+interface:
+  display_name: "关键词价值分析"
+  short_description: "按需求/转化/成本效率/趋势/相关性给关键词打分，输出 S/A/B/C 优先级与出价上限"
+  default_prompt: "帮我分析这些关键词的价值，排出优先级和出价上限。"
+policy:
+  allow_implicit_invocation: true

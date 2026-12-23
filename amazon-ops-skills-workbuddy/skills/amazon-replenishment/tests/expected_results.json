@@ -1,0 +1,14 @@
+{
+  "summary": {
+    "today": "2026-12-14",
+    "sku_count": 3,
+    "urgent": ["SKU-A", "SKU-C"],
+    "reorder_count": 2,
+    "total_reorder_amount": 4420.0
+  },
+  "plan": {
+    "SKU-A": {"daily_sales": 10.0, "days_onhand": 12.0, "lead_time_days": 62.0, "reorder_qty": 800, "reorder_amount": 4000.0, "order_date": "2026-10-10", "urgency": "断货风险"},
+    "SKU-B": {"reorder_qty": 0, "urgency": "充足/无需补货"},
+    "SKU-C": {"daily_sales": 3.0, "days_onhand": 13.3, "lead_time_days": 50.0, "reorder_qty": 140, "reorder_amount": 420.0, "urgency": "断货风险"}
+  }
+}

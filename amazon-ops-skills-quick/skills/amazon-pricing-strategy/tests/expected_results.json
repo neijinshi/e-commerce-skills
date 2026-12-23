@@ -1,0 +1,53 @@
+{
+  "_test": {
+    "script": "pricing_strategy.py",
+    "args": [
+      "--input",
+      "{HERE}/sample_pricing.csv",
+      "--outdir",
+      "{OUT}"
+    ],
+    "json": "pricing_strategy.json"
+  },
+  "checks": [
+    {
+      "path": "summary.sku_count",
+      "value": 4
+    },
+    {
+      "path": "summary.decrease_count",
+      "value": 3
+    },
+    {
+      "path": "summary.hold_count",
+      "value": 1
+    },
+    {
+      "path": "summary.loss_count",
+      "value": 0
+    },
+    {
+      "path": "products.0.floor_price",
+      "value": 18.82,
+      "tol": 0.01
+    },
+    {
+      "path": "products.0.suggested_price",
+      "value": 22.86,
+      "tol": 0.01
+    },
+    {
+      "path": "products.0.action",
+      "value": "降价/验证溢价"
+    },
+    {
+      "path": "products.3.suggested_price",
+      "value": 14.82,
+      "tol": 0.01
+    },
+    {
+      "path": "products.3.action",
+      "value": "维持"
+    }
+  ]
+}

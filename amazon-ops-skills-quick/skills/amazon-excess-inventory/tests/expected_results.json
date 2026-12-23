@@ -1,0 +1,68 @@
+{
+  "_test": {
+    "script": "excess_inventory.py",
+    "args": [
+      "--input",
+      "{HERE}/sample_excess.csv",
+      "--outdir",
+      "{OUT}"
+    ],
+    "json": "excess_inventory.json"
+  },
+  "checks": [
+    {
+      "path": "summary.sku_count",
+      "value": 5
+    },
+    {
+      "path": "summary.slow_count",
+      "value": 4
+    },
+    {
+      "path": "summary.slow_capital_tied",
+      "value": 16250.0,
+      "tol": 0.01
+    },
+    {
+      "path": "summary.slow_units",
+      "value": 1800.0,
+      "tol": 0.1
+    },
+    {
+      "path": "summary.total_aged_units",
+      "value": 770.0,
+      "tol": 0.1
+    },
+    {
+      "path": "summary.total_ltsf_est",
+      "value": 325.0,
+      "tol": 0.01
+    },
+    {
+      "path": "summary.total_monthly_holding_slow",
+      "value": 1052.5,
+      "tol": 0.01
+    },
+    {
+      "path": "summary.total_best_recovery",
+      "value": 22723.39,
+      "tol": 0.05
+    },
+    {
+      "path": "summary.p0_count",
+      "value": 2
+    },
+    {
+      "path": "summary.top_priority_sku",
+      "value": "SKU-B"
+    },
+    {
+      "path": "skus.0.sku",
+      "value": "SKU-B"
+    },
+    {
+      "path": "skus.0.recommended",
+      "value": "降价促销（-25%，销量×2.5）"
+    }
+  ]
+}

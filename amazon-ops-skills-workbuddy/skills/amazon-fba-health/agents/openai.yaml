@@ -1,0 +1,6 @@
+interface:
+  display_name: "FBA 库存健康分析"
+  short_description: "FOS 可售天数、冗余/断货/库龄风险、IPI 预估与处理动作"
+  default_prompt: "帮我分析 FBA 库存健康度：哪些会断货、哪些积压、库龄风险多大。"
+policy:
+  allow_implicit_invocation: true

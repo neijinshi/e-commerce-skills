@@ -1,0 +1,8 @@
+asin,brand,title,price,rating,reviews,monthly_sales,bsr,category,material,size,color,pattern,features,images,video,a_plus,coupon,best_seller,amazon_choice,variations,launch_date,is_own
+B0OWN,OwnBrand,Waffle Shower Curtain White 72x72,29.99,4.4,120,600,1500,Shower Curtains,waffle,72x72,white,solid,hookless;waterproof,6,n,n,n,n,n,1,2025-06-01,1
+B0C1,BrandA,Waffle Shower Curtain White Hookless,35.99,4.6,2500,3000,300,Shower Curtains,waffle,72x72,white,solid,hookless;waterproof;quick dry;no liner needed,7,y,y,n,y,y,3,2023-03-01,0
+B0C2,BrandB,Cotton Shower Curtain Ivory,24.99,4.3,800,1800,900,Shower Curtains,cotton,72x72,ivory,solid,waterproof;cotton;quick dry,6,n,n,y,n,n,1,2024-02-01,0
+B0C3,BrandC,Polyester Shower Curtain White,19.99,4.1,300,1200,2000,Shower Curtains,polyester,72x72,white,solid,waterproof;machine washable,5,n,n,y,n,n,1,2024-08-01,0
+B0C4,BrandD,Linen Shower Curtain Cream Extra Long,39.99,4.7,5000,2500,450,Shower Curtains,linen,72x84,cream,solid,hookless;no liner needed;quick dry,8,y,y,n,y,n,2,2022-05-01,0
+B0C5,BrandE,Waffle Shower Curtain White,27.99,4.2,150,500,5000,Shower Curtains,waffle,72x72,white,solid,hookless,6,n,n,n,n,n,1,2025-01-01,0
+B0C6,BrandF,Cotton Shower Curtain White,31.99,4.5,900,1500,1100,Shower Curtains,cotton,72x72,white,solid,waterproof;quick dry,7,n,y,n,n,n,1,2023-11-01,0

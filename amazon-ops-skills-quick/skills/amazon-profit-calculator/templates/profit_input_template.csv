@@ -1,0 +1,4 @@
+sku,product_name,price,cogs,freight,packaging,referral_rate,referral_min,fba_fee,storage,return_rate,return_processing,target_acos,target_margin,cvr,inventory_units,monthly_sales,goal,currency
+SKU-A,Waffle Shower Curtain White 72x72,29.99,5.50,1.80,0.60,0.15,0.30,5.20,0.30,0.05,0.50,,0.10,0.10,500,300,scale,USD
+SKU-B,Linen Shower Curtain Beige,19.99,7.00,2.50,0.80,0.15,0.30,5.50,0.30,0.08,0.50,,0.10,0.10,200,100,profit,USD
+SKU-C,Waffle Shower Curtain Extra Long 84 inch,39.99,9.00,3.00,1.00,0.15,0.30,6.00,0.40,0.03,0.50,0.25,0.12,0.08,200,150,scale,USD

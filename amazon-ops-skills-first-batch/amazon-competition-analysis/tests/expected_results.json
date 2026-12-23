@@ -1,0 +1,71 @@
+{
+  "_test": {
+    "script": "competition_analysis.py",
+    "args": [
+      "--input",
+      "{HERE}/sample_competitors.csv",
+      "--outdir",
+      "{OUT}",
+      "--as-of",
+      "2026-12-17"
+    ],
+    "json": "competition_analysis.json"
+  },
+  "checks": [
+    {
+      "path": "summary.asin_count",
+      "value": 12
+    },
+    {
+      "path": "summary.brand_count",
+      "value": 7
+    },
+    {
+      "path": "summary.total_monthly_revenue",
+      "value": 84170.0,
+      "tol": 0.1
+    },
+    {
+      "path": "summary.cr3",
+      "value": 0.5938,
+      "tol": 0.005
+    },
+    {
+      "path": "summary.hhi",
+      "value": 1684.3,
+      "tol": 30
+    },
+    {
+      "path": "summary.review_barrier_top10",
+      "value": 525.0,
+      "tol": 0.5
+    },
+    {
+      "path": "summary.rating_barrier_top10",
+      "value": 4.33,
+      "tol": 0.02
+    },
+    {
+      "path": "summary.price_cv",
+      "value": 0.341,
+      "tol": 0.02
+    },
+    {
+      "path": "summary.price_intense",
+      "value": false
+    },
+    {
+      "path": "summary.new_product_share",
+      "value": 0.1544,
+      "tol": 0.005
+    },
+    {
+      "path": "summary.new_in_top10",
+      "value": 2
+    },
+    {
+      "path": "summary.verdict",
+      "value": "竞争激烈"
+    }
+  ]
+}

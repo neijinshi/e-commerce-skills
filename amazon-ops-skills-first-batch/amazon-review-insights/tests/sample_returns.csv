@@ -1,0 +1,6 @@
+asin,sku,reason,quantity,refund_amount,date
+B0TEST0001,SKU-A,Too short,3,89.97,2026-09-26
+B0TEST0001,SKU-A,Changed mind,2,59.98,2026-10-03
+B0TEST0001,SKU-A,Damaged,1,29.99,2026-10-04
+B0TEST0001,SKU-A,Too short,1,29.99,2026-10-27
+B0TEST0001,SKU-A,Mold smell,2,59.98,2026-10-29

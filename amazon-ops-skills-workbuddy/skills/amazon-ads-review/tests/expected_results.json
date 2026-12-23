@@ -1,0 +1,85 @@
+{
+  "_test": {
+    "script": "ads_review.py",
+    "args": [
+      "--input",
+      "{HERE}/sample_campaigns.csv",
+      "--outdir",
+      "{OUT}",
+      "--target-acos",
+      "0.20",
+      "--days",
+      "30"
+    ],
+    "json": "ads_review.json"
+  },
+  "checks": [
+    {
+      "path": "summary.campaign_count",
+      "value": 8
+    },
+    {
+      "path": "summary.total_spend",
+      "value": 436.0,
+      "tol": 0.01
+    },
+    {
+      "path": "summary.total_sales",
+      "value": 1482.0,
+      "tol": 0.01
+    },
+    {
+      "path": "summary.overall_acos",
+      "value": 0.2942,
+      "tol": 0.001
+    },
+    {
+      "path": "summary.waste_spend",
+      "value": 40.0,
+      "tol": 0.01
+    },
+    {
+      "path": "summary.waste_share",
+      "value": 0.0917,
+      "tol": 0.001
+    },
+    {
+      "path": "summary.top_campaign_share",
+      "value": 0.2752,
+      "tol": 0.001
+    },
+    {
+      "path": "summary.star_count",
+      "value": 1
+    },
+    {
+      "path": "summary.zombie_count",
+      "value": 1
+    },
+    {
+      "path": "summary.high_acos_count",
+      "value": 4
+    },
+    {
+      "path": "summary.structure_score",
+      "value": 83.0,
+      "tol": 0.1
+    },
+    {
+      "path": "summary.health",
+      "value": "健康"
+    },
+    {
+      "path": "campaigns.1.layer",
+      "value": "明星活动"
+    },
+    {
+      "path": "campaigns.3.layer",
+      "value": "僵尸活动"
+    },
+    {
+      "path": "campaigns.7.layer",
+      "value": "样本不足"
+    }
+  ]
+}

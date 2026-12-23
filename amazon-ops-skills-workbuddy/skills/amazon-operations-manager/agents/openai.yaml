@@ -1,0 +1,6 @@
+interface:
+  display_name: "运营总控"
+  short_description: "识别业务场景、编排下游技能、汇总按影响排序的老板行动清单"
+  default_prompt: "帮我看看今天该做什么 / 这个 ASIN 销量下滑了，安排相关技能一起诊断。"
+policy:
+  allow_implicit_invocation: true

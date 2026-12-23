@@ -1,0 +1,6 @@
+interface:
+  display_name: "A+ 品牌内容策划"
+  short_description: "A+ 模块结构、每个模块文案要点、素材清单与合规检查"
+  default_prompt: "帮我做这个产品的 A+ 品牌内容策划，给出模块结构和每个模块的文案。"
+policy:
+  allow_implicit_invocation: true

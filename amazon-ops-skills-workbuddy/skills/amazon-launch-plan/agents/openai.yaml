@@ -1,0 +1,6 @@
+interface:
+  display_name: "新品推广计划"
+  short_description: "生成 90 天新品推广路线图：阶段目标、广告投放、预算、库存与里程碑"
+  default_prompt: "帮我给这个新品做 90 天推广计划，包括广告预算、阶段目标和补货节点。"
+policy:
+  allow_implicit_invocation: true

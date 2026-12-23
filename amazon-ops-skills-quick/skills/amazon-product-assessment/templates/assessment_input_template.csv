@@ -1,0 +1,3 @@
+candidate,price,cogs,freight,packaging,fba_fee,referral_rate,return_rate,target_acos,cvr,target_margin,search_volume,growth_rate,cr3,reviews_avg,rating_avg,target_monthly_units,moq,lead_time_days,launch_cost,ad_budget_first_month,ip_risk,compliance_risk,diff_score
+Waffle Shower Curtain,29.99,8.2,2.0,0.6,5.2,0.15,0.05,,0.10,0.10,48000,0.12,0.60,850,4.3,300,600,45,8000,3000,低,低,4
+Extra Long Shower Curtain,39.99,11.5,2.8,0.8,6.0,0.15,0.06,,0.09,0.10,26000,0.18,0.55,420,4.1,200,500,55,6000,2500,中,中,3

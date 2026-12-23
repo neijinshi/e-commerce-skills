@@ -1,0 +1,67 @@
+{
+  "_test": {
+    "script": "traffic_reverse.py",
+    "args": [
+      "--input",
+      "{HERE}/sample_traffic.csv",
+      "--own",
+      "{HERE}/sample_own.csv",
+      "--outdir",
+      "{OUT}"
+    ],
+    "json": "traffic_reverse.json"
+  },
+  "checks": [
+    {
+      "path": "summary.asin_count",
+      "value": 2
+    },
+    {
+      "path": "summary.keyword_count",
+      "value": 12
+    },
+    {
+      "path": "summary.unique_keyword_count",
+      "value": 11
+    },
+    {
+      "path": "summary.total_traffic_value",
+      "value": 33320.0,
+      "tol": 0.1
+    },
+    {
+      "path": "summary.gap_count",
+      "value": 8
+    },
+    {
+      "path": "summary.high_value_gap_count",
+      "value": 2
+    },
+    {
+      "path": "summary.top_opportunity.keyword",
+      "value": "hookless shower curtain"
+    },
+    {
+      "path": "summary.top_opportunity.priority_score",
+      "value": 81.8,
+      "tol": 0.1
+    },
+    {
+      "path": "keys.0.in_own",
+      "value": true
+    },
+    {
+      "path": "keys.0.quadrant",
+      "value": "P1 守住优化"
+    },
+    {
+      "path": "asin_stats.0.asin",
+      "value": "B001"
+    },
+    {
+      "path": "asin_stats.0.top1_share",
+      "value": 0.4136,
+      "tol": 0.001
+    }
+  ]
+}

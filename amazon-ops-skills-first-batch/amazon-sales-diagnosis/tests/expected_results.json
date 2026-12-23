@@ -1,0 +1,28 @@
+{
+  "summary": {
+    "asin_count": 2,
+    "declining_asins": ["B0AAA", "B0BBB"],
+    "worst": "B0AAA"
+  },
+  "asin": {
+    "B0AAA": {
+      "verdict": "流量下滑主导",
+      "top_driver": "流量（会话）",
+      "sales_change": -0.4,
+      "effect_sessions": -840.0,
+      "effect_cvr": 140.0,
+      "effect_aov": -140.0,
+      "sales_delta_window": -840.0
+    },
+    "B0BBB": {
+      "verdict": "转化下滑主导",
+      "top_driver": "转化率（CVR）",
+      "sales_change": -0.2857142857142857,
+      "effect_sessions": 0.0,
+      "effect_cvr": -350.0,
+      "effect_aov": 0.0,
+      "sales_delta_window": -350.0,
+      "signals": ["转化率下滑", "Buy Box 占比下降", "评分下降"]
+    }
+  }
+}

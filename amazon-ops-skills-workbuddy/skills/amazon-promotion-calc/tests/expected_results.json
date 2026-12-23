@@ -1,0 +1,54 @@
+{
+  "_test": {
+    "script": "promotion_calc.py",
+    "args": [
+      "--input",
+      "{HERE}/sample_promo.csv",
+      "--outdir",
+      "{OUT}"
+    ],
+    "json": "promotion_calc.json"
+  },
+  "checks": [
+    {
+      "path": "summary.promo_count",
+      "value": 4
+    },
+    {
+      "path": "summary.worthwhile_count",
+      "value": 1
+    },
+    {
+      "path": "summary.loss_count",
+      "value": 3
+    },
+    {
+      "path": "summary.total_profit_delta",
+      "value": -754.8,
+      "tol": 0.1
+    },
+    {
+      "path": "promos.0.promo_price",
+      "value": 25.49,
+      "tol": 0.01
+    },
+    {
+      "path": "promos.0.break_even_lift",
+      "value": 2.18,
+      "tol": 0.01
+    },
+    {
+      "path": "promos.0.verdict",
+      "value": "亏本"
+    },
+    {
+      "path": "promos.3.verdict",
+      "value": "划算"
+    },
+    {
+      "path": "promos.2.promo_unit_profit",
+      "value": -0.281,
+      "tol": 0.01
+    }
+  ]
+}

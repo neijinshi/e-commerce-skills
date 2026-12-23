@@ -1,0 +1,6 @@
+interface:
+  display_name: "运营日报分析"
+  short_description: "老板版每日简报：核心指标、异常清单、今日待办"
+  default_prompt: "根据这份每日数据出一份老板版运营日报，列出异常和今日待办。"
+policy:
+  allow_implicit_invocation: true

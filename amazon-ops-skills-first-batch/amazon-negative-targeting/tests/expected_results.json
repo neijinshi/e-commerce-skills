@@ -1,0 +1,89 @@
+{
+  "_test": {
+    "script": "negative_targeting.py",
+    "args": [
+      "--input",
+      "{HERE}/sample_terms.csv",
+      "--existing-negatives",
+      "{HERE}/sample_negatives.csv",
+      "--outdir",
+      "{OUT}",
+      "--target-acos",
+      "0.20",
+      "--aov",
+      "30"
+    ],
+    "json": "negative_targeting.json"
+  },
+  "checks": [
+    {
+      "path": "summary.term_count",
+      "value": 12
+    },
+    {
+      "path": "summary.negative_count",
+      "value": 3
+    },
+    {
+      "path": "summary.negative_exact_count",
+      "value": 3
+    },
+    {
+      "path": "summary.negative_phrase_count",
+      "value": 0
+    },
+    {
+      "path": "summary.negative_spend",
+      "value": 49.2,
+      "tol": 0.01
+    },
+    {
+      "path": "summary.negative_spend_share",
+      "value": 0.1729,
+      "tol": 0.001
+    },
+    {
+      "path": "summary.high_acos_count",
+      "value": 2
+    },
+    {
+      "path": "summary.harvest_count",
+      "value": 4
+    },
+    {
+      "path": "summary.conflict_count",
+      "value": 4
+    },
+    {
+      "path": "summary.report_cvr",
+      "value": 0.1063,
+      "tol": 0.001
+    },
+    {
+      "path": "summary.target_cpc",
+      "value": 0.6378,
+      "tol": 0.001
+    },
+    {
+      "path": "summary.top_negative.term",
+      "value": "shower curtain liner plastic"
+    },
+    {
+      "path": "harvest.0.term",
+      "value": "waffle shower curtain"
+    },
+    {
+      "path": "harvest.0.suggested_bid",
+      "value": 0.64,
+      "tol": 0.01
+    },
+    {
+      "path": "harvest.0.conflict",
+      "value": true
+    },
+    {
+      "path": "root_waste.0.ngram",
+      "value": "curtain"
+    }
+  ]
+}

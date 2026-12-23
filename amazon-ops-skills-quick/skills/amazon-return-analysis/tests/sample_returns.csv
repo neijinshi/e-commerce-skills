@@ -1,0 +1,13 @@
+order_id,sku,asin,return_date,quantity,refund_amount,reason,condition,buyer_comment
+112-0001,SKU-A,B0AAA,2026-11-05,1,29.99,Too short for my shower,unsellable,It was way shorter than the size chart said
+112-0002,SKU-B,B0BBB,2026-11-08,1,34.99,Water leaks through,unsellable,Water leaks through the fabric every time
+112-0003,SKU-B,B0BBB,2026-11-12,1,34.99,Water leaks through,unsellable,Water goes right through it
+112-0004,SKU-B,B0BBB,2026-11-15,2,69.98,Water leaks through,defective,Leaked from day one
+112-0005,SKU-A,B0AAA,2026-11-20,1,29.99,Too short for my shower,unsellable,Too short for my tall shower
+112-0006,SKU-C,B0CCC,2026-11-22,1,39.99,Damaged on arrival,unsellable,The package arrived crushed and the curtain was torn
+112-0007,SKU-C,B0CCC,2026-11-25,1,39.99,Mold smell,defective,There was a strong mold smell when opened
+112-0008,SKU-B,B0BBB,2026-12-01,1,34.99,Changed my mind,new,Changed my mind, no longer needed
+112-0009,SKU-A,B0AAA,2026-12-03,1,29.99,Missing hooks,unsellable,Only 10 hooks in the package instead of 12
+112-0010,SKU-B,B0BBB,2026-12-06,1,34.99,Water leaks through,unsellable,Still leaking after washing
+112-0011,SKU-D,B0DDD,2026-12-08,1,14.99,Quality is cheap,defective,Very thin and cheap feeling fabric
+112-0012,SKU-B,B0BBB,2026-12-10,1,34.99,Not as described,unsellable,The color is different from the picture

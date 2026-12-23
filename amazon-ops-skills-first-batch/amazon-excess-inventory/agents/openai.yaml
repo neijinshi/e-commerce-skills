@@ -1,0 +1,6 @@
+interface:
+  display_name: "滞销库存处理"
+  short_description: "识别滞销/冗余库存，比较继续卖/降价/促销/移除/清货的回收金额并给方案"
+  default_prompt: "帮我处理滞销库存：哪些是滞销、怎么清最划算、能回收多少钱。"
+policy:
+  allow_implicit_invocation: true

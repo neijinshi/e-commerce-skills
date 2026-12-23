@@ -1,0 +1,3 @@
+sku,product_name,price,cogs,freight,packaging,fba_fee,referral_rate,promo_type,discount_rate,discount_amount,promo_fee,per_unit_fee,baseline_daily_units,duration_days,expected_lift,extra_ad_spend
+SKU-A,Waffle Shower Curtain,29.99,8.2,2.0,0.6,5.2,0.15,Coupon,0.15,,0,0,10,7,2.0,200
+SKU-A,Waffle Shower Curtain,29.99,8.2,2.0,0.6,5.2,0.15,Lightning Deal,0.25,,150,0,10,1,4.0,100

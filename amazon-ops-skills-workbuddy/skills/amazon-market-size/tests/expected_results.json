@@ -1,0 +1,92 @@
+{
+  "_test": {
+    "script": "market_size.py",
+    "args": [
+      "--input",
+      "{HERE}/sample_market.csv",
+      "--outdir",
+      "{OUT}",
+      "--as-of",
+      "2026-12-17"
+    ],
+    "json": "market_size.json"
+  },
+  "checks": [
+    {
+      "path": "summary.asin_count",
+      "value": 10
+    },
+    {
+      "path": "summary.brand_count",
+      "value": 6
+    },
+    {
+      "path": "summary.total_monthly_revenue",
+      "value": 74613.2,
+      "tol": 0.05
+    },
+    {
+      "path": "summary.total_monthly_units",
+      "value": 2680,
+      "tol": 0.5
+    },
+    {
+      "path": "summary.avg_price",
+      "value": 27.84,
+      "tol": 0.01
+    },
+    {
+      "path": "summary.cr3",
+      "value": 0.6699,
+      "tol": 0.001
+    },
+    {
+      "path": "summary.hhi",
+      "value": 1987.3,
+      "tol": 2
+    },
+    {
+      "path": "summary.new_product_share",
+      "value": 0.1211,
+      "tol": 0.001
+    },
+    {
+      "path": "summary.growth_rate",
+      "value": 0.0674,
+      "tol": 0.002
+    },
+    {
+      "path": "summary.market_level",
+      "value": "中等市场"
+    },
+    {
+      "path": "summary.concentration_level",
+      "value": "中度集中"
+    },
+    {
+      "path": "summary.growth_level",
+      "value": "稳步增长"
+    },
+    {
+      "path": "summary.verdict",
+      "value": "可关注：中等市场，需结合竞争门槛判断"
+    },
+    {
+      "path": "brands.0.brand",
+      "value": "BrandA"
+    },
+    {
+      "path": "price_bands.0.band",
+      "value": "<15"
+    },
+    {
+      "path": "price_bands.0.revenue",
+      "value": 8994.0,
+      "tol": 0.05
+    },
+    {
+      "path": "price_bands.5.band",
+      "value": "≥75"
+    }
+  ]
+}

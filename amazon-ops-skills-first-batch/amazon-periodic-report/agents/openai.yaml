@@ -1,0 +1,6 @@
+interface:
+  display_name: "周报月报"
+  short_description: "按周/月汇总核心指标并对比上期，输出经营复盘报告与 Top 变动 ASIN"
+  default_prompt: "帮我出这份数据的周报（或月报），对比上期看变化和原因。"
+policy:
+  allow_implicit_invocation: true

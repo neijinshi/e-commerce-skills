@@ -1,0 +1,7 @@
+开始日期,结束日期,广告组合名称,货币,广告活动名称,广告组名称,国家/地区,投放,匹配类型,客户搜索词,展示量,点击量,花费,7天总销售额,7天总订单数(#),7天内广告SKU销售额,7天内其他SKU销售额
+2026-10-01,2026-10-31,Portfolio,USD,Campaign-1,AG-1,US,shower curtain,EXACT,shower curtain,10000,200,160,800,20,500,300
+2026-10-01,2026-10-31,Portfolio,USD,Campaign-1,AG-1,US,shower curtain,EXACT,shower curtain liner,2000,30,20,0,0,0,0
+2026-10-01,2026-10-31,Portfolio,USD,Campaign-2,AG-2,US,shower curtain,PHRASE,waffle shower curtain,1000,20,12,120,4,80,40
+2026-10-01,2026-10-31,Portfolio,USD,Campaign-1,AG-1,US,shower curtain,EXACT,hotel shower curtain,800,12,8,0,0,0,0
+2026-10-01,2026-10-31,Portfolio,USD,Campaign-2,AG-2,US,shower curtain,PHRASE,cream shower curtain,500,10,5,60,2,40,20
+2026-10-01,2026-10-31,Portfolio,USD,Campaign-3,AG-3,US,shower curtain rod,BROAD,shower curtain rod,300,6,4,0,0,0,0

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Review 评论分析"
+  short_description: "好评卖点、差评痛点、退货原因与 VOC 洞察"
+  default_prompt: "分析这份 Review 导出，提炼差评痛点、好评卖点和退货原因，并给老板版建议。"
+policy:
+  allow_implicit_invocation: true

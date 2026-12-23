@@ -1,0 +1,90 @@
+{
+  "_test": {
+    "script": "launch_review.py",
+    "args": [
+      "--input",
+      "{HERE}/sample_launch_daily.csv",
+      "--launch-date",
+      "2026-09-01",
+      "--target-daily-units",
+      "15",
+      "--target-acos",
+      "0.25",
+      "--outdir",
+      "{OUT}"
+    ],
+    "json": "launch_review.json"
+  },
+  "checks": [
+    {
+      "path": "summary.launch_date",
+      "value": "2026-09-01"
+    },
+    {
+      "path": "summary.latest_date",
+      "value": "2026-09-30"
+    },
+    {
+      "path": "summary.days_since_launch",
+      "value": 30
+    },
+    {
+      "path": "summary.stage",
+      "value": "爬坡期"
+    },
+    {
+      "path": "summary.verdict",
+      "value": "预警"
+    },
+    {
+      "path": "summary.total_sales",
+      "value": 8577.14,
+      "tol": 0.05
+    },
+    {
+      "path": "summary.total_orders",
+      "value": 286
+    },
+    {
+      "path": "summary.overall_acos",
+      "value": 0.3124,
+      "tol": 0.001
+    },
+    {
+      "path": "summary.last7_daily_units",
+      "value": 14.71,
+      "tol": 0.05
+    },
+    {
+      "path": "summary.rating_latest",
+      "value": 4.32,
+      "tol": 0.01
+    },
+    {
+      "path": "summary.reviews_gained",
+      "value": 10
+    },
+    {
+      "path": "summary.natural_share",
+      "value": 0.4301,
+      "tol": 0.001
+    },
+    {
+      "path": "summary.failed_count",
+      "value": 1
+    },
+    {
+      "path": "summary.stock_days",
+      "value": 34.9,
+      "tol": 0.1
+    },
+    {
+      "path": "kpi_results.0.status",
+      "value": "达标"
+    },
+    {
+      "path": "kpi_results.3.status",
+      "value": "未达标"
+    }
+  ]
+}

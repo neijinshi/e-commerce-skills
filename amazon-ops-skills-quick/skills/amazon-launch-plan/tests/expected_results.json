@@ -1,0 +1,104 @@
+{
+  "_test": {
+    "script": "launch_plan.py",
+    "args": [
+      "--input",
+      "{HERE}/sample_product.csv",
+      "--start-date",
+      "2026-12-17",
+      "--outdir",
+      "{OUT}"
+    ],
+    "json": "launch_plan.json"
+  },
+  "checks": [
+    {
+      "path": "summary.plan_count",
+      "value": 1
+    },
+    {
+      "path": "summary.sku",
+      "value": "SKU-NEW"
+    },
+    {
+      "path": "summary.start_date",
+      "value": "2026-12-17"
+    },
+    {
+      "path": "summary.break_even_acos",
+      "value": 0.2908,
+      "tol": 0.001
+    },
+    {
+      "path": "summary.target_acos",
+      "value": 0.2036,
+      "tol": 0.001
+    },
+    {
+      "path": "summary.target_profit",
+      "value": 2.6164,
+      "tol": 0.01
+    },
+    {
+      "path": "summary.max_cpc",
+      "value": 0.6105,
+      "tol": 0.005
+    },
+    {
+      "path": "summary.ad_budget_90d",
+      "value": 9000.0,
+      "tol": 0.01
+    },
+    {
+      "path": "summary.forecast_units_90",
+      "value": 1062.0,
+      "tol": 0.1
+    },
+    {
+      "path": "summary.days_of_supply",
+      "value": 53.3,
+      "tol": 0.1
+    },
+    {
+      "path": "summary.inventory_gap",
+      "value": 472.0,
+      "tol": 0.1
+    },
+    {
+      "path": "summary.reorder_date",
+      "value": "2026-12-25"
+    },
+    {
+      "path": "summary.reorder_qty",
+      "value": 480
+    },
+    {
+      "path": "summary.reorder_cost",
+      "value": 3936.0,
+      "tol": 0.01
+    },
+    {
+      "path": "summary.campaign_count",
+      "value": 19
+    },
+    {
+      "path": "summary.phase_names",
+      "value": [
+        "冷启动",
+        "爬坡",
+        "放量",
+        "稳定盈利"
+      ]
+    },
+    {
+      "path": "plans.0.phases.0.daily_units_target",
+      "value": 4.5,
+      "tol": 0.01
+    },
+    {
+      "path": "plans.0.phases.3.daily_units_target",
+      "value": 15.0,
+      "tol": 0.01
+    }
+  ]
+}

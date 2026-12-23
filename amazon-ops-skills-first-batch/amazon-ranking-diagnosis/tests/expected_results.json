@@ -1,0 +1,62 @@
+{
+  "_test": {
+    "script": "ranking_diagnosis.py",
+    "args": [
+      "--input",
+      "{HERE}/sample_ranking.csv",
+      "--outdir",
+      "{OUT}",
+      "--page-size",
+      "16"
+    ],
+    "json": "ranking_diagnosis.json"
+  },
+  "checks": [
+    {
+      "path": "summary.keyword_count",
+      "value": 10
+    },
+    {
+      "path": "summary.lost_first_page_count",
+      "value": 2
+    },
+    {
+      "path": "summary.sharp_drop_count",
+      "value": 3
+    },
+    {
+      "path": "summary.newly_first_page_count",
+      "value": 1
+    },
+    {
+      "path": "summary.not_indexed_count",
+      "value": 1
+    },
+    {
+      "path": "summary.total_visibility_loss",
+      "value": 17354.9,
+      "tol": 1
+    },
+    {
+      "path": "summary.top_priority.keyword",
+      "value": "shower curtain liner"
+    },
+    {
+      "path": "keywords.0.priority_score",
+      "value": 100.0,
+      "tol": 0.1
+    },
+    {
+      "path": "keywords.1.keyword",
+      "value": "shower curtain"
+    },
+    {
+      "path": "keywords.1.rank_change",
+      "value": -6
+    },
+    {
+      "path": "summary.warnings",
+      "value": []
+    }
+  ]
+}

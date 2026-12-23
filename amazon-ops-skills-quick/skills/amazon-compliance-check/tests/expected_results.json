@@ -1,0 +1,62 @@
+{
+  "_test": {
+    "script": "compliance_check.py",
+    "args": [
+      "--input",
+      "{HERE}/sample_listings.csv",
+      "--outdir",
+      "{OUT}"
+    ],
+    "json": "compliance_check.json"
+  },
+  "checks": [
+    {
+      "path": "summary.listing_count",
+      "value": 4
+    },
+    {
+      "path": "summary.high_risk_count",
+      "value": 2
+    },
+    {
+      "path": "summary.clean_count",
+      "value": 2
+    },
+    {
+      "path": "summary.issue_count",
+      "value": 16
+    },
+    {
+      "path": "summary.critical_issue_count",
+      "value": 10
+    },
+    {
+      "path": "summary.top_risk_listing",
+      "value": "B0BBB"
+    },
+    {
+      "path": "summary.issues_by_rule.绝对化/排名用语",
+      "value": 3
+    },
+    {
+      "path": "listings.0.asin",
+      "value": "B0BBB"
+    },
+    {
+      "path": "listings.0.risk_level",
+      "value": "高风险"
+    },
+    {
+      "path": "listings.1.asin",
+      "value": "B0DDD"
+    },
+    {
+      "path": "listings.1.risk_level",
+      "value": "高风险"
+    },
+    {
+      "path": "listings.2.risk_level",
+      "value": "通过"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+sku,product_name,supplier,cogs,moq,carton_qty,lead_time_days,shipping_days,freight,fba_available,in_transit,units_30,target_days_cover,deposit_rate,payment_terms_days
+SKU-A,Waffle Shower Curtain,SupplierA,8.2,500,50,30,25,2.0,900,400,450,45,0.30,30

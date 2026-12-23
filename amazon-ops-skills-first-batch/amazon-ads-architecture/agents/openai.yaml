@@ -1,0 +1,6 @@
+interface:
+  display_name: "广告架构规划"
+  short_description: "按产品阶段和预算生成广告活动结构、预算分配、竞价基准与上线节奏"
+  default_prompt: "帮我给这些产品规划广告架构：开哪些活动、怎么分预算、初始竞价多少。"
+policy:
+  allow_implicit_invocation: true

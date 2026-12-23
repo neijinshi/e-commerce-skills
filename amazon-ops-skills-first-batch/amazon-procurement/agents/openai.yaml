@@ -1,0 +1,6 @@
+interface:
+  display_name: "采购与资金规划"
+  short_description: "按销量与交期算采购量/下单时间/MOQ，排月度资金计划并识别资金缺口"
+  default_prompt: "帮我做采购计划：每个 SKU 什么时候下单、下多少、每月要备多少资金。"
+policy:
+  allow_implicit_invocation: true

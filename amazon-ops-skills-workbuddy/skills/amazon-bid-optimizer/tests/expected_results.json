@@ -1,0 +1,18 @@
+{
+  "summary": {
+    "keyword_count": 5,
+    "total_spend": 269.0,
+    "total_sales": 1230.0
+  },
+  "keywords": {
+    "shower curtain": {"target_cpc": 1.0, "suggested_bid": 0.8, "action": "维持", "confidence": "高"},
+    "waffle shower curtain": {"target_cpc": 1.5, "suggested_bid": 0.62, "action": "加价 10-15%", "confidence": "高"},
+    "shower curtain liner": {"target_cpc": 0.36, "suggested_bid": 0.6, "action": "降价 15-20%", "confidence": "高"},
+    "hotel shower curtain": {"suggested_bid": 0.45, "action": "降价/暂停/否定候选", "confidence": "低"},
+    "cream shower curtain": {"suggested_bid": 0.6, "action": "观察（样本不足）", "confidence": "低"}
+  },
+  "budget": {
+    "C1": {"action": "加预算 20%-30%", "suggested_daily_budget": 37.5},
+    "C2": {"action": "降预算 20% 或先降竞价", "suggested_daily_budget": 40.0}
+  }
+}

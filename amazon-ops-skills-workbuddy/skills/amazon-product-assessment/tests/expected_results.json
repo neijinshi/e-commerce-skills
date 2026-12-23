@@ -1,0 +1,46 @@
+{
+  "_test": {
+    "script": "product_assessment.py",
+    "args": [
+      "--input",
+      "{HERE}/sample_assessment.csv",
+      "--outdir",
+      "{OUT}",
+      "--min-score",
+      "60"
+    ],
+    "json": "product_assessment.json"
+  },
+  "checks": [
+    {
+      "path": "summary.candidate_count",
+      "value": 4
+    },
+    {
+      "path": "candidates.0.decision",
+      "value": "立项"
+    },
+    {
+      "path": "summary.go",
+      "contains": "Waffle Shower Curtain"
+    },
+    {
+      "path": "summary.drop",
+      "contains": "Budget Shower Liner"
+    },
+    {
+      "path": "candidates.0.candidate",
+      "value": "Premium Bamboo Curtain"
+    },
+    {
+      "path": "candidates.0.payback_months",
+      "value": 32.7,
+      "tol": 0.1
+    },
+    {
+      "path": "candidates.3.pre_ad_profit",
+      "value": -2.0685,
+      "tol": 0.01
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "促销活动测算"
+  short_description: "促销价、折扣、费用、预估增量下的盈亏平衡与利润对比，判断活动划不划算"
+  default_prompt: "帮我测算这几个促销活动划不划算，要卖多少单才回本。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,9 @@
+campaign,campaign_type,targeting_type,budget,impressions,clicks,spend,sales,orders,days_active
+SP-Auto-SKU-A-Discovery,SP,auto,25,45000,150,55.00,180.00,6,30
+SP-Exact-SKU-A-Core,SP,manual,60,60000,300,120.00,720.00,24,30
+SP-Phrase-SKU-A-Research,SP,manual,20,18000,90,42.00,60.00,2,30
+SP-Broad-SKU-A-Test,SP,manual,15,12000,80,40.00,0,0,30
+SP-ASIN-SKU-A-Defense,SP,auto,10,9000,60,36.00,90.00,3,30
+SP-ASIN-SKU-A-Conquest,SP,manual,20,15000,70,48.00,72.00,3,30
+SB-Brand-SKU-A,SB,manual,15,30000,120,90.00,360.00,12,30
+SP-Exact-SKU-A-New,SP,manual,15,2000,10,5.00,0,0,3

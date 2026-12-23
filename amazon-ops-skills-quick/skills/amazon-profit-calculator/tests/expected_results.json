@@ -1,0 +1,22 @@
+{
+  "products": {
+    "SKU-A": {
+      "pre_ad_profit": 11.4415,
+      "break_even_acos": 0.3815,
+      "target_acos": 0.2671,
+      "target_profit": 3.4325,
+      "max_cpc": 0.8009,
+      "verdict": "健康偏薄"
+    },
+    "SKU-B": {
+      "pre_ad_profit": -0.3485,
+      "verdict": "亏损（广告前）"
+    },
+    "SKU-C": {
+      "target_acos": 0.25,
+      "target_profit": 4.039,
+      "max_cpc": 0.7998,
+      "verdict": "健康偏薄"
+    }
+  }
+}

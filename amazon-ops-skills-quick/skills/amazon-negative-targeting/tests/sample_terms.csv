@@ -1,0 +1,13 @@
+term,campaign,ad_group,match_type,targeting,impressions,clicks,spend,sales,orders
+waffle shower curtain,SP-Exact-Core,AG-Core,exact,waffle shower curtain,4000,40,44.00,239.92,8
+hookless shower curtain,SP-Exact-Core,AG-Core,exact,hookless shower curtain,2600,25,28.00,174.95,5
+mold resistant shower curtain,SP-Exact-Core,AG-Core,exact,mold resistant shower curtain,2100,20,22.00,98.97,3
+shower curtain,SP-Auto-Discovery,AG-Auto,auto,close match,9000,60,66.00,209.93,6
+shower curtain for bathroom,SP-Phrase-Research,AG-Research,phrase,shower curtain,3000,30,30.00,59.98,2
+shower curtain liner plastic,SP-Auto-Discovery,AG-Auto,auto,close match,2500,18,21.60,0,0
+shower curtain rod,SP-Phrase-Research,AG-Research,phrase,shower curtain,1500,12,14.40,0,0
+curtain rings,SP-Auto-Discovery,AG-Auto,auto,close match,900,6,7.20,0,0
+cheap curtains,SP-Auto-Discovery,AG-Auto,auto,loose match,1100,7,9.10,0,0
+hotel shower curtain,SP-Phrase-Research,AG-Research,phrase,shower curtain,1400,15,18.00,39.99,1
+bathroom curtain hooks,SP-Phrase-Research,AG-Research,broad,shower curtain,1600,11,13.20,0,0
+extra long shower curtain,SP-Exact-Core,AG-Core,exact,extra long shower curtain,1200,10,11.00,79.98,2

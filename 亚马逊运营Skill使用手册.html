@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亚马逊运营 Skill 使用手册（老板版）</title>
+<style>
+:root { --ink:#1f2328; --muted:#59636e; --line:#d8dee4; --accent:#0b6bcb; --soft:#f6f8fa; }
+* { box-sizing: border-box; }
+body { margin:0; padding:32px 16px 64px; background:#fff; color:var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",
+    "Microsoft YaHei", "Noto Sans CJK SC", "Segoe UI", sans-serif;
+  line-height:1.75; font-size:16px; }
+main { max-width: 960px; margin: 0 auto; }
+h1 { font-size: 30px; line-height:1.3; margin: 0 0 16px; padding-bottom:12px; border-bottom: 2px solid var(--line); }
+h2 { font-size: 23px; margin: 44px 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+h3 { font-size: 18.5px; margin: 28px 0 10px; }
+p { margin: 10px 0; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+blockquote { margin: 14px 0; padding: 10px 16px; border-left: 4px solid var(--accent);
+  background: var(--soft); border-radius: 0 6px 6px 0; color: #30363d; }
+blockquote p { margin: 4px 0; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.92em;
+  background: #eff1f3; padding: 1px 5px; border-radius: 4px; }
+pre { background: #1f2328; color: #f0f3f6; padding: 12px 16px; border-radius: 8px; overflow-x: auto; }
+pre code { background: transparent; padding: 0; color: inherit; }
+table { border-collapse: collapse; width: 100%; margin: 14px 0 18px; font-size: 14.5px; }
+th, td { border: 1px solid var(--line); padding: 8px 10px; vertical-align: top; text-align: left; }
+th { background: var(--soft); font-weight: 600; }
+tr:nth-child(even) td { background: #fbfcfd; }
+ul, ol { margin: 8px 0; padding-left: 24px; }
+li { margin: 4px 0; }
+hr { border: none; border-top: 1px solid var(--line); margin: 32px 0; }
+strong { color: #0f1419; }
+@media print {
+  body { padding: 0; font-size: 12.5px; }
+  main { max-width: none; }
+  h2 { page-break-after: avoid; }
+  table, blockquote, pre { page-break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<main>
+<h1>亚马逊运营 Skill 使用手册（老板版）</h1>
+<blockquote><p><strong>适用工具</strong>：Codex（AI 助手）＋ 领星 ERP 报表<br><strong>使用对象</strong>：老板 / 运营主管（不需要懂技术、不需要懂 Excel 公式）<br><strong>使用方式</strong>：上传报表 → 说一句话 → 拿到「老板简报 + Excel 行动清单」<br><strong>安全边界</strong>：只做分析、只出建议；<strong>不会</strong>自动登录后台，<strong>不会</strong>自动改价、改广告、下单、上架——所有动作由人确认后手动执行。</p></blockquote>
+<hr>
+<h2 id="目录">目录</h2>
+<ol><li><a href="#一先看懂-3-件事">先看懂 3 件事</a></li><li><a href="#二第一次使用装好-3-步只做一次">第一次使用：装好 3 步（只做一次）</a></li><li><a href="#三日常怎么用3-步">日常怎么用：3 步</a></li><li><a href="#四40-个技能什么时候用哪个">40 个技能：什么时候用哪个</a></li><li><a href="#五12-个场景照着做">12 个场景，照着做</a></li></ol>
+<p>5.5 <a href="#五之二第二批-28-个技能速查按模块">第二批 28 个技能速查（按模块）</a></p>
+<ol start="6"><li><a href="#六拿到报告后老板看这-4-个地方">拿到报告后，老板看这 4 个地方</a></li><li><a href="#七数据从哪来领星导出对照表">数据从哪来：领星导出对照表</a></li><li><a href="#八三个完整对话示例">三个完整对话示例</a></li><li><a href="#九常见问题">常见问题</a></li><li><a href="#十一页速查卡可截图保存">一页速查卡（可截图保存）</a></li><li><a href="#十一小词典看不懂的词查这里">小词典：看不懂的词查这里</a></li></ol>
+<hr>
+<h2 id="一先看懂-3-件事">一、先看懂 3 件事</h2>
+<ol><li><strong>这是什么</strong></li></ol>
+<p>40 个装在 Codex 里的「运营专家」。每个专家会一套固定的活：算利润、诊断广告、看评论、算补货……你叫它，它就按标准流程把报表算完、写完。</p>
+<ol start="2"><li><strong>怎么用</strong></li></ol>
+<p>从领星导出 Excel/CSV → 上传给 Codex → 说一句「帮我……」→ 拿到<strong>老板简报</strong>（一句话结论 + 影响金额 + 要你拍板的事）和 <strong>Excel 行动清单</strong>（可直接转给运营执行）。</p>
+<ol start="3"><li><strong>它不会做什么</strong></li></ol>
+<p>它不会登录你的领星或亚马逊后台，不会自己改价、改广告、下采购单、上传 Listing。所有建议都是「建议 + 待确认」，由你或运营确认后，去后台手动改。</p>
+<blockquote><p>一句话记住：<strong>你负责导出文件和拍板，AI 负责计算、诊断和列清单。</strong></p></blockquote>
+<hr>
+<h2 id="二第一次使用装好-3-步只做一次">二、第一次使用：装好 3 步（只做一次）</h2>
+<h3 id="第-1-步把技能放进-codex">第 1 步：把技能放进 Codex</h3>
+<ol><li>解压 <code>amazon-ops-skills-first-batch.zip</code>，得到 <code>amazon-ops-skills-first-batch</code> 文件夹，里面是 40 个以 <code>amazon-</code> 开头的子文件夹。</li><li>把这 <strong>40 个 <code>amazon-*</code> 文件夹</strong> 复制到电脑上的 <code>~/.agents/skills/</code> 目录（旧版 Codex 也可以放到 <code>~/.codex/skills/</code>）。两种方式任选其一：</li></ol>
+<ul><li><strong>用命令（最简单，会自动建好文件夹）</strong>：在解压出来的 <code>amazon-ops-skills-first-batch</code> 文件夹里打开终端，复制粘贴：</li></ul>
+<pre><code>mkdir -p ~/.agents/skills
+cp -R amazon-* ~/.agents/skills/</code></pre>
+<ul><li><strong>用鼠标</strong>：访达（Mac）按 <code>⌘ + Shift + G</code>，输入 <code>~/.agents/skills</code> 回车；如果提示找不到这个文件夹，就先输入 <code>~/.agents</code> 回车，在里面新建一个 <code>skills</code> 文件夹（<code>.agents</code> 是隐藏文件夹，可在访达里按 <code>⌘ + Shift + .</code> 显示）。</li></ul>
+<ol start="3"><li>注意：<strong>只复制 40 个 <code>amazon-*</code> 文件夹</strong>。<code>_shared</code>、<code>README.md</code>、<code>run_all_tests.py</code> 不是技能，不用复制。</li></ol>
+<h3 id="第-2-步让-codex-帮你装读写-excel-的小组件只做一次">第 2 步：让 Codex 帮你装读写 Excel 的小组件（只做一次）</h3>
+<p>不用自己开终端。打开 Codex 对话，把下面这句话复制发给它：</p>
+<blockquote><p>请帮我安装 openpyxl（3.1 或更高版本），装好后确认一下能不能正常读写 Excel 文件。</p></blockquote>
+<ul><li>Codex 会自己运行安装命令；如果它问你是否允许执行命令，点「同意 / 允许」即可。</li><li>看到 Codex 回复已经装好、可以正常读写 Excel，就说明这一步完成了。</li><li>如果它说没装上，直接把它的报错复制回给它，说「再帮我换个方法试试」。</li></ul>
+<h3 id="第-3-步确认安装成功">第 3 步：确认安装成功</h3>
+<ul><li>打开（或重启）Codex，输入 <code>/skills</code>，能看到 40 个以 <code>amazon-</code> 开头的技能，就成功了。</li><li>想更稳妥：在 <code>amazon-ops-skills-first-batch</code> 文件夹里运行 <code>python3 run_all_tests.py</code>，看到最后一行 <strong><code>40/40 passed</code></strong> 即可。</li></ul>
+<p>装好以后就不用再动了；以后每天只做下面「第三部分」的事。</p>
+<hr>
+<h2 id="三日常怎么用3-步">三、日常怎么用：3 步</h2>
+<h3 id="第-1-步导出">第 1 步：导出</h3>
+<p>在领星导出你要分析的报表，<code>.xlsx</code> 或 <code>.csv</code> 都行。 <strong>一个文件只放一个站点、一种货币</strong>（美元表放一个文件，加元表放另一个文件）。</p>
+<h3 id="第-2-步上传">第 2 步：上传</h3>
+<p>打开 Codex 对话，把文件拖进去（或点上传按钮）。</p>
+<h3 id="第-3-步说一句话">第 3 步：说一句话</h3>
+<p>按这个句式说：</p>
+<blockquote><p><strong>「这是我的【什么报表】，帮我【做什么】，重点告诉我【你最想知道什么】。」</strong></p></blockquote>
+<p>例如：</p>
+<blockquote><p>「这是我 10 月的广告搜索词报告，帮我做广告诊断，告诉我该否定哪些词、哪些词可以加价、预算怎么挪。」</p></blockquote>
+<p><strong>三种叫法，效果一样：</strong></p>
+<table><thead><tr><th>方式</th><th>怎么做</th><th>适合</th></tr></thead><tbody><tr><td>直接说人话（推荐）</td><td>上传文件后直接说需求，如「帮我出今天的运营日报」</td><td>大多数情况</td></tr><tr><td>点名技能</td><td>输入 <code>$amazon-daily-report</code> 再加需求</td><td>想指定某个技能时</td></tr><tr><td>技能列表</td><td>输入 <code>/skills</code>，从列表里选</td><td>忘了名字时</td></tr></tbody></table>
+<blockquote><p><strong>小提示</strong>：多给一句背景，结果更准。比如「目标 ACOS 是 20%」「这是新品第 3 周」「上周把竞价降了 10%」。<br>不知道给什么也没关系——报告会写明它用了哪些假设，以及还缺什么数据。</p></blockquote>
+<h3 id="你会得到什么">你会得到什么？</h3>
+<p>每个技能都会固定给两份东西：</p>
+<ul><li><strong>老板简报</strong>（显示在对话里，同时存成一个 <code>.md</code> 文件）：先是一句话结论，再说影响金额和需要你拍板的事。</li><li><strong>Excel 明细</strong>（<code>.xlsx</code>）：一个工作表（sheet）一个主题，例如「否定候选」「补货计划」，可以直接转给运营照着改。</li></ul>
+<p>文件保存在 Codex 告诉你的输出文件夹里（一般在项目目录下的 <code>out/...</code>）。Codex 会把路径写出来，点开即可。</p>
+<hr>
+<h2 id="四40-个技能什么时候用哪个">四、40 个技能：什么时候用哪个</h2>
+<table><thead><tr><th>你遇到的事</th><th>技能</th><th>点名调用</th><th>你可以直接这样说</th><th>你要上传</th></tr></thead><tbody><tr><td>不知道从哪下手 / 好几个问题</td><td>运营总控</td><td><code>$amazon-operations-manager</code></td><td>「帮我看看今天该先做什么」</td><td>手头有的报表（缺什么它会说）</td></tr><tr><td>每天看经营状况</td><td>运营日报</td><td><code>$amazon-daily-report</code></td><td>「出一份日报，列出异常和今天待办」</td><td>每日销售/流量/广告/库存数据</td></tr><tr><td>每周/每月复盘广告</td><td>广告搜索词分析</td><td><code>$amazon-ads-search-term-analysis</code></td><td>「分析搜索词报告，哪些词该否定、哪些该收割」</td><td>广告搜索词报告</td></tr><tr><td>要调竞价、调预算</td><td>广告竞价与预算优化</td><td><code>$amazon-bid-optimizer</code></td><td>「按目标 ACOS 20%，给竞价和预算建议」</td><td>关键词/投放表现表</td></tr><tr><td>算一个产品赚不赚钱</td><td>产品利润测算</td><td><code>$amazon-profit-calculator</code></td><td>「算这几个 SKU 的利润、盈亏平衡 ACOS、最高 CPC」</td><td>成本表</td></tr><tr><td>销量突然掉了</td><td>销量下滑诊断</td><td><code>$amazon-sales-diagnosis</code></td><td>「这个 ASIN 最近 7 天销量下滑，帮我找原因」</td><td>每日销售/流量/广告表</td></tr><tr><td>怕断货 / 该不该下单</td><td>智能补货预测</td><td><code>$amazon-replenishment</code></td><td>「哪些 SKU 该补货、补多少、什么时候下单」</td><td>库存 + 销量表</td></tr><tr><td>建词库 / 拓词</td><td>关键词词库构建</td><td><code>$amazon-keyword-research</code></td><td>「把关键词合并成词库，分出拓词和否词候选」</td><td>关键词导出表（可多张）</td></tr><tr><td>看竞品、找差异化</td><td>竞品深度分析</td><td><code>$amazon-competitor-analysis</code></td><td>「分析这些竞品，和我们的产品对比，找差异化机会」</td><td>竞品数据表</td></tr><tr><td>看评论、找痛点</td><td>Review 评论分析</td><td><code>$amazon-review-insights</code></td><td>「提炼差评痛点、好评卖点和退货原因」</td><td>评论导出（可加退货表）</td></tr><tr><td>现有 Listing 体检</td><td>Listing 诊断优化</td><td><code>$amazon-listing-audit</code></td><td>「诊断这份 Listing，最该先改哪 3 项」</td><td>现有 Listing 文案</td></tr><tr><td>写新 Listing 文案</td><td>Listing 文案生成</td><td><code>$amazon-listing-writer</code></td><td>「根据产品资料写一版 Listing，并做合规检查」</td><td>产品事实表（+ 关键词表更好）</td></tr></tbody></table>
+<hr>
+<h2 id="五12-个场景照着做">五、12 个场景，照着做</h2>
+<h3 id="1-运营总控--不知道从哪开始就先找它">1. 运营总控 —— 不知道从哪开始，就先找它</h3>
+<ul><li><strong>它是什么</strong>：总入口。你只说要什么，它判断该叫哪些技能、按什么顺序做，最后汇总成一页「今天先做什么」。</li><li><strong>你可以这样说</strong>：</li></ul>
+<blockquote><p>「帮我看下这周的运营情况，告诉我今天最该做的 3 件事。」<br>「这个 ASIN 销量下滑了，帮我安排相关技能一起诊断。」</p></blockquote>
+<ul><li><strong>要上传</strong>：你有哪张表就传哪张；缺表它会直接告诉你还需要哪张报表。</li><li><strong>你会拿到</strong>：一页《运营行动清单》——一句话结论 → 今日必做（最多 3 件，带影响金额）→ 本周/观察 → 需要你拍板 → 数据缺口。</li><li><strong>适合</strong>：周一复盘、好几个问题不知道先处理哪个。</li></ul>
+<h3 id="2-运营日报--每天早上-5-分钟">2. 运营日报 —— 每天早上 5 分钟</h3>
+<ul><li><strong>要上传</strong>：一段时间的每日数据，一行 = 日期 × ASIN，包含：会话、订单、销售额、广告花费/广告销售额、退款金额、FBA 可售库存、售价、评分。建议至少 8 天（系统用近 7 天做对比）。</li><li><strong>你可以这样说</strong>：</li></ul>
+<blockquote><p>「根据这份每日数据出一份老板版日报，列出异常和今日待办。」</p></blockquote>
+<ul><li><strong>你会拿到</strong>：<code>daily_report.xlsx</code>——01-每日简报、02-异常清单、03-ASIN明细、04-今日待办、05-近7日动作跟踪（可选）。</li><li><strong>先看</strong>：异常清单里「预估影响金额」最大的 1–3 行；每条异常后面都标了「建议调用哪个技能」。</li><li><strong>注意</strong>：广告数据通常延迟 1–2 天，报告会注明。</li></ul>
+<h3 id="3-广告搜索词分析--广告复盘的主力">3. 广告搜索词分析 —— 广告复盘的主力</h3>
+<ul><li><strong>要上传</strong>：领星「广告管理 → 搜索词 → 导出」的搜索词报告。需要有：客户搜索词、广告活动/广告组、投放、匹配类型、曝光、点击、花费、7 天销售额、7 天订单数。</li><li><strong>你可以这样说</strong>：</li></ul>
+<blockquote><p>「分析这份搜索词报告，目标 ACOS 20%，告诉我该否定哪些词、哪些词可以拓词收割、竞价和预算怎么调。」</p></blockquote>
+<ul><li><strong>你会拿到</strong>：诊断报告 + <code>search_term_analysis.xlsx</code>（总览、活动诊断、匹配方式、词根分析、否定候选、拓词候选、搜索词明细、零成交词等）。</li><li><strong>先看</strong>：一句话结论；「否定候选」分 P1（可直接执行）和 P2（先确认产品结构）；「拓词候选」。</li><li><strong>注意</strong>：清单要拿去<strong>亚马逊广告后台手动操作</strong>；改完 7 天后再复盘。它只建议否定「点了 ≥5 次还没有单」的词，1 次点击的长尾词不会乱否定。报告没有后台真实出价时，竞价只会给「加/减 10%–15%」这样的相对幅度。</li></ul>
+<h3 id="4-广告竞价与预算优化--把目标-acos-落到每个词">4. 广告竞价与预算优化 —— 把目标 ACOS 落到每个词</h3>
+<ul><li><strong>要上传</strong>：关键词/投放层表现表：活动、广告组、关键词、匹配方式、曝光、点击、订单、销售额、花费、当前竞价、日预算（可选：售价、目标 ACOS）。</li><li><strong>你可以这样说</strong>：</li></ul>
+<blockquote><p>「按目标 ACOS 20%，给我每个关键词的竞价调整和活动预算建议。」</p></blockquote>
+<ul><li><strong>你会拿到</strong>：<code>bid_optimizer.xlsx</code>——01-竞价建议、02-活动预算建议。</li><li><strong>先看</strong>：加价/降价/观察各多少个词、哪些活动该加预算、需要拍板的清单。</li><li><strong>注意</strong>：它默认单次调整不超过 ±25%；点击少于 10 次的词只标「观察」。如果先用「产品利润测算」算出目标 ACOS，可以把它一起给这个技能。</li></ul>
+<h3 id="5-产品利润测算--算清楚到底赚不赚钱">5. 产品利润测算 —— 算清楚「到底赚不赚钱」</h3>
+<ul><li><strong>要上传</strong>：成本表（领星「财务 → 利润报表 / 成本表」）。必填：SKU、售价、采购成本；越全越准：头程、包装、FBA 费、佣金率、退货率、转化率、库存数量等。</li><li><strong>你可以这样说</strong>：</li></ul>
+<blockquote><p>「帮我算这几个 SKU 的利润、盈亏平衡 ACOS、目标 ACOS 和最高 CPC。」</p></blockquote>
+<ul><li><strong>你会拿到</strong>：<code>profit_model.xlsx</code>——01-单品利润模型、02-ACOS 敏感性、03-口径与假设，外加老板简报。</li><li><strong>先看</strong>：拍板表里有没有亏损 SKU、盈亏平衡 ACOS 是多少。<strong>这个数字就是广告技能要用的「目标 ACOS」</strong>。</li><li><strong>注意</strong>：售价和成本要用同一种货币；用了哪些假设（退货率、转化率）报告里都会写出来。</li></ul>
+<h3 id="6-销量下滑诊断--销量掉了先别急着降价">6. 销量下滑诊断 —— 销量掉了，先别急着降价</h3>
+<ul><li><strong>要上传</strong>：近 14–30 天每日销售数据：日期、ASIN、会话、订单、销售额、售价、广告曝光/点击/花费/销售额、Buy Box 占比、库存、评分、评论数、竞品价。</li><li><strong>你可以这样说</strong>：</li></ul>
+<blockquote><p>「这个 ASIN 最近 7 天销量下滑了，对比前 7 天帮我找原因。」</p></blockquote>
+<ul><li><strong>你会拿到</strong>：<code>sales_diagnosis.xlsx</code>——诊断总览、指标对比、归因分解、异常信号、行动清单。</li><li><strong>先看</strong>：「归因分解」——销售额的下降有多少来自<strong>流量</strong>、多少来自<strong>转化率</strong>、多少来自<strong>客单价</strong>。报告会告诉你下一步该查广告、Listing 还是竞品。</li><li><strong>注意</strong>：用 7 天窗口对比，别用单天；如果期间断过货，先告诉它。</li></ul>
+<h3 id="7-智能补货预测--什么时候下单下多少">7. 智能补货预测 —— 什么时候下单、下多少</h3>
+<ul><li><strong>要上传</strong>：库存表：SKU、FBA 可售、待入库、在途、采购/物流/入仓天数、近 7/14/30/60/90 天销量、MOQ、装箱数、采购单价、目标覆盖天数。</li><li><strong>你可以这样说</strong>：</li></ul>
+<blockquote><p>「根据这份库存和销量数据，算哪些 SKU 该补货、补多少、什么时候下单、要花多少钱。」</p></blockquote>
+<ul><li><strong>你会拿到</strong>：<code>replenishment_plan.xlsx</code>——01-补货计划、02-库存健康。</li><li><strong>先看</strong>：紧急度为「断货风险」的 SKU；「建议下单日」「建议补货量」「下单金额」。</li><li><strong>注意</strong>：旺季、大促、船期延误时，让它把安全库存天数调高再算一次。</li></ul>
+<h3 id="8-关键词词库构建--把散落的词变成一份资产">8. 关键词词库构建 —— 把散落的词变成一份资产</h3>
+<ul><li><strong>要上传</strong>：一个或多个关键词表（搜索词报告、领星「关键词排名 / 流量词 / 广告搜索词」导出、卖家精灵导出等），最常见的是 <code>keyword + 搜索量/曝光/点击/订单/花费/销售额</code>。</li><li><strong>你可以这样说</strong>：</li></ul>
+<blockquote><p>「把这些关键词导出合并成标准关键词库，分出拓词候选和否词候选。」</p></blockquote>
+<ul><li><strong>你会拿到</strong>：<code>keyword_library.xlsx</code>——01-标准词库、02-分类汇总、03-拓词候选、04-否词候选、05-词根统计。</li><li><strong>先看</strong>：机会词数量、Top 10 拓词候选；「否词候选」要人工过一眼，别误伤相关词。</li><li><strong>注意</strong>：词是按规则初分类的，竞品品牌词、无关词请人工确认。</li></ul>
+<h3 id="9-竞品深度分析--定价和差异化前先看对手">9. 竞品深度分析 —— 定价和差异化前先看对手</h3>
+<ul><li><strong>要上传</strong>：竞品数据表，一行一个 ASIN：ASIN、品牌、价格、评分、评论数、月销、材质/尺寸/颜色、卖点、图片数、视频、A+、优惠券；自家产品标 <code>is_own=1</code>（或告诉它你的 ASIN）。</li><li><strong>你可以这样说</strong>：</li></ul>
+<blockquote><p>「分析这些竞品，和我们的产品对比，看看价格带、评论门槛和差异化机会。」</p></blockquote>
+<ul><li><strong>你会拿到</strong>：<code>competitor_analysis.xlsx</code>——竞品对比矩阵、价格带、评论与销量门槛、属性卖点对比、差异化机会。</li><li><strong>先看</strong>：一句话结论 +「差异化机会」（Top 3 有、我们没有的属性）。</li><li><strong>注意</strong>：月销是第三方工具的估算数，不同工具差距大；对比时要用同规格产品。</li></ul>
+<h3 id="10-review-评论分析--用户到底在夸什么骂什么">10. Review 评论分析 —— 用户到底在夸什么、骂什么</h3>
+<ul><li><strong>要上传</strong>：评论导出（星级、标题、正文、日期、变体等）；有退货表就一起传（退货原因、退款金额）。</li><li><strong>你可以这样说</strong>：</li></ul>
+<blockquote><p>「分析这份评论导出，提炼差评痛点、好评卖点和退货原因，并给我建议。」</p></blockquote>
+<ul><li><strong>你会拿到</strong>：<code>review_insights.xlsx</code>——总览、星级分布、差评痛点 TOP、好评卖点 TOP、退货原因、差评高频词。</li><li><strong>先看</strong>：差评痛点 Top 3、好评卖点 Top 3（带用户原话）。好评卖点可以交给「Listing 文案生成」，差评痛点交给「Listing 诊断」。</li><li><strong>注意</strong>：评论少于 30 条时只看趋势，别当成结构性问题。</li></ul>
+<h3 id="11-listing-诊断优化--给现有链接做个体检">11. Listing 诊断优化 —— 给现有链接做个体检</h3>
+<ul><li><strong>要上传</strong>：现有 Listing，一行一个：主标题、副标题（或完整标题）、五点、描述、Search Terms、图片数、视频、A+、价格、评分、评论数、类目；再配一份关键词表更好。</li><li><strong>你可以这样说</strong>：</li></ul>
+<blockquote><p>「诊断这份 Listing，给我综合分、最该先改的 3 项和修改建议。」</p></blockquote>
+<ul><li><strong>你会拿到</strong>：<code>listing_audit.xlsx</code>——诊断总览、问题清单、关键词覆盖、文案明细、COSMO 语义覆盖、Alexa 智能导购问答；综合分按 <strong>A9（45%）+ COSMO（30%）+ Alexa for Shopping（25%）</strong> 计算。</li><li><strong>先看</strong>：高风险问题（违规词、主/副标题超长、缺图、缺五点）→ 再看关键词覆盖、COSMO 语义概念覆盖和智能导购问答可回答性。</li><li><strong>注意</strong>：只诊断不改稿；要改文案就接着用「Listing 文案生成」。</li></ul>
+<h3 id="12-listing-文案生成--根据事实写合规文案">12. Listing 文案生成 —— 根据事实写合规文案</h3>
+<ul><li><strong>要上传</strong>：产品事实表（产品类型 <code>product_type</code> 必填；材质、尺寸、颜色、卖点、规格、保养、认证等越全越好）；关键词表可选。</li><li><strong>你可以这样说</strong>：</li></ul>
+<blockquote><p>「根据这份产品资料写一版亚马逊 Listing 文案（主标题 + 副标题 + 五点 + 描述 + Search Terms），并做合规检查。」</p></blockquote>
+<ul><li><strong>你会拿到</strong>：<code>listing_draft.xlsx</code>——01-Listing文案、02-关键词覆盖、03-合规检查、04-事实清单。标题分 <strong>主标题（≤75 字符）+ 副标题（≤125 字符）</strong>，拼接完整标题 ≤200 字符，兼顾 A9 搜索词、COSMO 语义概念与 Alexa for Shopping 智能导购问答。</li><li><strong>先看</strong>：「合规检查」+「待确认」——资料里没写的参数它会标「待确认」，不会瞎编。</li><li><strong>注意</strong>：文案是草稿，<strong>必须人工确认后再手动复制到亚马逊后台</strong>；它不会自动上传。</li></ul>
+<hr>
+<hr>
+<h2 id="五之二第二批-28-个技能速查按模块">五之二、第二批 28 个技能速查（按模块）</h2>
+<blockquote><p>第二批面向「选品 → 上新 → 推广 → 定价促销 → 库存采购 → 复盘 → 合规售后」全链路，仍然是<strong>上传分析、只出建议、不自动改后台</strong>。每个技能都用同样的方式：上传对应报表 → 说一句话 → 拿「老板简报 + Excel」。</p></blockquote>
+<h3 id="a-市场调研选品">A. 市场调研选品</h3>
+<table><thead><tr><th>技能</th><th>你上传什么</th><th>你这样说</th><th>你会拿到</th></tr></thead><tbody><tr><td><strong>市场容量分析</strong> <code>amazon-market-size</code></td><td>类目 Top ASIN（价格/月销/品牌/上架日期）</td><td>「这个类目市场多大，值不值得进」</td><td>月销售额/销量、均价、价格带、CR3/HHI、新品占比、判断</td></tr><tr><td><strong>市场竞争分析</strong> <code>amazon-competition-analysis</code></td><td>类目/竞品 ASIN 数据</td><td>「这个类目是红海还是蓝海」</td><td>集中度、评论/评分门槛、竞争难度分、进入建议</td></tr><tr><td><strong>选品机会挖掘</strong> <code>amazon-product-opportunity</code></td><td>一批候选品/机会词</td><td>「哪些品机会大，排个序」</td><td>五维评分、A/B/C/D 分级、下一步验证动作</td></tr><tr><td><strong>产品立项评估</strong> <code>amazon-product-assessment</code></td><td>候选品成本 + 市场/竞争数据</td><td>「这几个品能不能立项」</td><td>五维评分、单品经济模型、首批投入与回本月数、立项/观察/放弃</td></tr></tbody></table>
+<h3 id="b-竞品洞察">B. 竞品洞察</h3>
+<table><thead><tr><th>技能</th><th>你上传什么</th><th>你这样说</th><th>你会拿到</th></tr></thead><tbody><tr><td><strong>产品差异化分析</strong> <code>amazon-differentiation</code></td><td>竞品属性表（0/1 卖点列）+ 自家一行 + 可选痛点</td><td>「找差异化机会和空白点」</td><td>属性渗透矩阵、空白机会、基础项缺口、独有卖点、定位建议</td></tr><tr><td><strong>竞品动态监控</strong> <code>amazon-competitor-monitor</code></td><td>本期 + 上期竞品快照</td><td>「竞品最近有什么异动」</td><td>价格/评分/评论/BSR/月销/优惠券/A+/标题异动清单与应对</td></tr></tbody></table>
+<h3 id="c-关键词流量">C. 关键词流量</h3>
+<table><thead><tr><th>技能</th><th>你上传什么</th><th>你这样说</th><th>你会拿到</th></tr></thead><tbody><tr><td><strong>关键词价值分析</strong> <code>amazon-keyword-value</code></td><td>关键词表（搜索量/CVR/CPC/趋势/相关性）</td><td>「哪些词值得投，出价上限多少」</td><td>S/A/B/C/D 优先级、目标 CPC、预估订单与广告成本</td></tr><tr><td><strong>竞品流量反查</strong> <code>amazon-traffic-reverse</code></td><td>竞品流量词报表 + 自家词库</td><td>「竞品靠什么词出单，我们该抢哪些」</td><td>流量来源结构、流量缺口、P0/P1/P2 抢词清单</td></tr><tr><td><strong>关键词排名诊断</strong> <code>amazon-ranking-diagnosis</code></td><td>两期关键词排名</td><td>「哪些词掉出首页了」</td><td>掉出首页/大幅下滑/未收录清单、流量损失、优化动作</td></tr></tbody></table>
+<h3 id="d-listing-视觉">D. Listing 视觉</h3>
+<table><thead><tr><th>技能</th><th>你上传什么</th><th>你这样说</th><th>你会拿到</th></tr></thead><tbody><tr><td><strong>主图副图策划</strong> <code>amazon-image-planner</code></td><td>产品资料（材质/尺寸/场景/卖点/关键词）</td><td>「帮我做一套主图副图策划」</td><td>主图合规检查、7 张副图分镜、关键词映射、拍摄需求单</td></tr><tr><td><strong>A+ 品牌内容策划</strong> <code>amazon-aplus-planner</code></td><td>品牌/产品资料</td><td>「帮我做 A+ 品牌内容策划」</td><td>7 个标准模块规划、英文文案草稿、素材清单、合规检查</td></tr></tbody></table>
+<h3 id="e-广告运营">E. 广告运营</h3>
+<table><thead><tr><th>技能</th><th>你上传什么</th><th>你这样说</th><th>你会拿到</th></tr></thead><tbody><tr><td><strong>广告架构规划</strong> <code>amazon-ads-architecture</code></td><td>产品价格/CVR/目标 ACOS/阶段/月预算/关键词</td><td>「广告怎么搭、预算怎么分」</td><td>活动清单（命名/匹配/竞价/日预算）、预算分配、7 天上线节奏</td></tr><tr><td><strong>广告否词拓词</strong> <code>amazon-negative-targeting</code></td><td>搜索词报告 + 已有否定词</td><td>「帮我整理否词和拓词清单」</td><td>否定精准/词组清单、拓词清单（含出价）、词根浪费、冲突检查</td></tr><tr><td><strong>广告结构复盘</strong> <code>amazon-ads-review</code></td><td>广告活动报表</td><td>「广告结构有没有问题，怎么重构」</td><td>活动分层、集中度/撞预算、结构健康分、重构方案与动作清单</td></tr></tbody></table>
+<h3 id="f-新品生命周期">F. 新品生命周期</h3>
+<table><thead><tr><th>技能</th><th>你上传什么</th><th>你这样说</th><th>你会拿到</th></tr></thead><tbody><tr><td><strong>新品推广计划</strong> <code>amazon-launch-plan</code></td><td>新品成本/库存/预算/关键词/交期</td><td>「给这个新品做 90 天推广计划」</td><td>四阶段路线图、广告计划、备货/补货节点、里程碑</td></tr><tr><td><strong>新品推广复盘</strong> <code>amazon-launch-review</code></td><td>新品每日数据 + 目标参数</td><td>「新品上市一个月了，达标了吗」</td><td>阶段 KPI 对照、达标/预警/未达标、周度趋势、下一步动作</td></tr><tr><td><strong>产品生命周期管理</strong> <code>amazon-lifecycle</code></td><td>多个月 SKU 月度数据</td><td>「这些产品各在什么阶段，哪些该清仓」</td><td>导入/成长/成熟/衰退/清仓判定 + 分阶段策略</td></tr></tbody></table>
+<h3 id="g-定价利润">G. 定价利润</h3>
+<table><thead><tr><th>技能</th><th>你上传什么</th><th>你这样说</th><th>你会拿到</th></tr></thead><tbody><tr><td><strong>定价策略分析</strong> <code>amazon-pricing-strategy</code></td><td>成本 + 竞品价格 + 月销量</td><td>「定价多少合适，要不要降价」</td><td>保本价/建议价/上限价、价格梯度模拟、调价建议</td></tr><tr><td><strong>促销活动测算</strong> <code>amazon-promotion-calc</code></td><td>促销方案（折扣/费用/天数/预估增量）+ 成本</td><td>「这个活动划不划算」</td><td>活动盈亏、盈亏平衡销量倍数、敏感性、划算/谨慎/亏本</td></tr><tr><td><strong>大促运营策划</strong> <code>amazon-deal-planning</code></td><td>大促 SKU 方案 + 大促日期</td><td>「Prime Day / 黑五怎么准备」</td><td>倒排时间表（T-30→T+3）、备货与缺口、活动盈亏、广告预算、风险清单</td></tr></tbody></table>
+<h3 id="h-库存供应链">H. 库存供应链</h3>
+<table><thead><tr><th>技能</th><th>你上传什么</th><th>你这样说</th><th>你会拿到</th></tr></thead><tbody><tr><td><strong>FBA 库存健康分析</strong> <code>amazon-fba-health</code></td><td>FBA 库存报表（可售/在途/库龄/近 30 天销量）</td><td>「库存健康吗，哪些会断货、哪些积压」</td><td>FOS 可售天数、断货/积压/库龄风险、IPI 预估、动作清单</td></tr><tr><td><strong>滞销库存处理</strong> <code>amazon-excess-inventory</code></td><td>库存 + 库龄 + 销量 + 成本</td><td>「滞销库存怎么清最划算」</td><td>滞销判定、四种方案对比（继续卖/降价/清货/移除）、推荐与时间表</td></tr><tr><td><strong>采购与资金规划</strong> <code>amazon-procurement</code></td><td>库存/在途/销量/交期/MOQ/账期</td><td>「什么时候下单、每月要多少资金」</td><td>采购计划、MOQ/整箱取整、月度付款计划、资金缺口与优先级</td></tr></tbody></table>
+<h3 id="i-经营复盘">I. 经营复盘</h3>
+<table><thead><tr><th>技能</th><th>你上传什么</th><th>你这样说</th><th>你会拿到</th></tr></thead><tbody><tr><td><strong>周报月报</strong> <code>amazon-periodic-report</code></td><td>多日经营数据</td><td>「出这份数据的周报 / 月报」</td><td>核心指标本期 vs 上期、增长/下滑 Top ASIN、每日趋势</td></tr><tr><td><strong>经营异常诊断</strong> <code>amazon-anomaly-detection</code></td><td>至少 7 天的每日经营数据</td><td>「哪里数据异常，什么原因」</td><td>稳健统计异常清单、影响金额、原因假设、下一步技能</td></tr><tr><td><strong>多店铺多产品分析</strong> <code>amazon-multi-store</code></td><td>多店铺/多产品汇总表</td><td>「哪个店最赚钱，哪些产品该淘汰」</td><td>店铺对比、产品四象限、类目汇总、资源分配建议</td></tr></tbody></table>
+<h3 id="j-合规售后">J. 合规售后</h3>
+<table><thead><tr><th>技能</th><th>你上传什么</th><th>你这样说</th><th>你会拿到</th></tr></thead><tbody><tr><td><strong>合规风险检查</strong> <code>amazon-compliance-check</code></td><td>Listing 文案/图片描述/ST/A+</td><td>「查一下有没有违规词、侵权风险」</td><td>高风险/中风险分级、问题清单、替换词库、自查清单</td></tr><tr><td><strong>客诉退货分析</strong> <code>amazon-return-analysis</code></td><td>退货报表 + 销量 + 客诉文本</td><td>「退货为什么这么多，怎么回复」</td><td>退货原因帕累托、SKU 退货率、客诉主题、回复话术草稿、改进动作</td></tr></tbody></table>
+<blockquote><p>小技巧：第二批技能与第一批可以串起来用。例如「准备上新」= 市场容量 → 竞争分析 → 选品机会 → 立项评估 → 关键词词库 → Listing 文案 → 图片/A+ 策划 → 合规检查 → 定价 → 广告架构 → 90 天推广计划；直接找 <code>amazon-operations-manager</code>（运营总控）说需求，它会自动按这个顺序编排。</p></blockquote>
+<h2 id="六拿到报告后老板看这-4-个地方">六、拿到报告后，老板看这 4 个地方</h2>
+<p>每个报告的结构都差不多，按这个顺序看，3 分钟就够：</p>
+<ol><li><strong>一句话结论</strong> —— 最上面加粗的那行。</li><li><strong>影响金额</strong> —— 这个问题值多少钱 / 能省多少钱 / 涉及多少单。</li><li><strong>需要你拍板</strong> —— 只有这几件事需要你点头：批预算、批采购金额、暂停/否定、降价/清库存。</li><li><strong>口径与假设</strong> —— 数据是哪天到哪天、用了什么假设。数字对不上时先看这里。</li></ol>
+<p><strong>优先级标记</strong>：<code>P0</code> = 今天做；<code>P1</code> = 本周做；<code>P2</code> = 先观察。</p>
+<p>Excel 的文件名和工作表名都是中文的，按编号 <code>01-</code>、<code>02-</code> 从头往后看即可。</p>
+<hr>
+<h2 id="七数据从哪来领星导出对照表">七、数据从哪来：领星导出对照表</h2>
+<blockquote><p>菜单名以你的领星版本为准；找不到同名菜单时，在领星顶部搜索框直接搜报表名，或导出含相同字段的报表都可以。</p></blockquote>
+<table><thead><tr><th>技能</th><th>在领星哪里导出</th><th>必须有的列</th><th>对应模板（列名照它改）</th></tr></thead><tbody><tr><td>广告搜索词分析</td><td>广告管理 → 搜索词 → 导出</td><td>客户搜索词、投放、匹配类型、曝光、点击、花费、7天销售额、7天订单数</td><td><code>search_term_input_template.csv</code></td></tr><tr><td>竞价与预算优化</td><td>广告管理 → 关键词 / 商品投放 → 导出</td><td>活动、广告组、关键词、匹配、曝光、点击、订单、销售额、花费、当前竞价</td><td><code>keyword_performance_template.csv</code></td></tr><tr><td>产品利润测算</td><td>财务 → 利润报表 / 成本表</td><td>sku、售价、采购成本（+ 头程、FBA 费、佣金等）</td><td><code>profit_input_template.csv</code></td></tr><tr><td>关键词词库</td><td>关键词排名 / 流量词 / 广告搜索词</td><td>关键词（+ 搜索量、曝光、点击、订单、花费、销售额）</td><td><code>keyword_input_template.csv</code></td></tr><tr><td>竞品分析</td><td>竞品 / 关键词排名 / 卖家精灵导出</td><td>asin、brand、price、rating、reviews、monthly_sales 等</td><td><code>competitor_input_template.csv</code></td></tr><tr><td>Review 分析</td><td>评论管理 → 导出 / 退货报表</td><td>星级、标题、正文、日期（退货：原因、金额）</td><td><code>review_input_template.csv</code></td></tr><tr><td>Listing 文案</td><td>产品档案 / Listing</td><td>product_type 等产品事实</td><td><code>product_facts_template.csv</code></td></tr><tr><td>Listing 诊断</td><td>Listing / 产品管理</td><td>主标题、副标题（或完整标题）、五点、描述、Search Terms、图片数、价格、评分</td><td><code>listing_input_template.csv</code></td></tr><tr><td>销量下滑诊断</td><td>销售 → 销售分析（按 ASIN / 日期）</td><td>日期、ASIN、会话、订单、销售额、广告、库存</td><td><code>sales_daily_template.csv</code></td></tr><tr><td>补货预测</td><td>库存 → 库存明细 / 补货建议</td><td>SKU、FBA 可售、在途、周期天数、销量、MOQ、装箱数</td><td><code>inventory_input_template.csv</code></td></tr><tr><td>运营日报</td><td>销售分析 + 广告 + 库存 + 退款</td><td>日期、ASIN、会话、订单、销售额、广告花费/销售额、退款、库存</td><td><code>daily_input_template.csv</code></td></tr><tr><td>运营总控</td><td>以上任意组合</td><td>自然语言 + 多张报表</td><td>—</td></tr></tbody></table>
+<p><strong>模板在哪？</strong> 在 <code>~/.agents/skills/amazon-xxx/templates/</code> 下面。例如利润测算的模板是： <code>~/.agents/skills/amazon-profit-calculator/templates/profit_input_template.csv</code></p>
+<p><strong>列名对不上怎么办？</strong> 别慌：</p>
+<ol><li>直接跟 Codex 说：「先帮我看看这份表哪些列没识别出来」（它会检查一遍）。</li><li>通常只是列名不同（比如「花费(USD)」和「花费」），把表头改成模板里的名字；或者跟 Codex 说「按模板的列名帮我整理一下这张表」。</li><li>常见的英文列名（如 campaign、clicks、spend）大多能自动识别。</li></ol>
+<p><strong>可选：不想每次导出？</strong> 可以给 Codex 配领星官方 MCP（只读查数，不写入）。需要领星超级管理员开通，配置方法见包内 <code>DEPLOY_LINGXING.md</code>。密钥只放本地配置，不要发给别人，也不要提交到 Git。<strong>不配也完全能用</strong>——本手册的上传方式就是默认方式。</p>
+<hr>
+<h2 id="八三个完整对话示例">八、三个完整对话示例</h2>
+<h3 id="例-1周一早上先看今天该干什么">例 1：周一早上，先看今天该干什么</h3>
+<ul><li><strong>你</strong>（上传上周每日销售数据）：<code>这是上周每天的销售数据，帮我出日报，并告诉我今天最该做的 3 件事。</code></li><li><strong>Codex</strong>（调用运营日报 + 运营总控）：</li></ul>
+<blockquote><p>一句话结论：昨日销售额 2,850（较近 7 日均值 −12%），发现 3 个异常，最优先：B0AAA 转化率下降，库存仅够 6 天。<br>今日待办：① [P0] B0AAA 库存告急 → 调用补货预测，今天确认采购；② [P0] B0AAA 转化率从 4.1% 降到 2.6% → 先做 Listing 诊断；③ [P1] 某搜索词花费上升 → 广告复盘时一起看。<br>需要你拍板：是否批准本周补货预算。</p></blockquote>
+<ul><li><strong>你</strong>：<code>好，先帮我做补货预测。</code> → 上传库存表 → 拿到补货计划 → 你拍板是否下单。</li></ul>
+<h3 id="例-2广告月复盘">例 2：广告月复盘</h3>
+<ul><li><strong>你</strong>（上传搜索词报告）：<code>分析我 10 月的广告搜索词报告，目标 ACOS 20%。</code></li><li><strong>Codex</strong>：先确认日期范围、站点、货币、目标 ACOS → 输出诊断报告 + <code>search_term_analysis.xlsx</code>（否定候选、拓词候选、竞价、预算）。</li><li><strong>你</strong>（看完后）：<code>把拓词候选和竞价调整也整理成能直接照着改的清单。</code></li><li><strong>Codex</strong>（调用竞价与预算技能）：给出每个词「加 10% / 减 15% / 暂停 / 观察」，以及活动预算从哪挪到哪。</li><li><strong>你 / 运营</strong>：按清单到亚马逊广告后台手动改。<strong>7 天后</strong>把新报告再传一次，看效果。</li></ul>
+<h3 id="例-3准备上一个新品">例 3：准备上一个新品</h3>
+<ul><li><strong>你</strong>：<code>我准备上一个新的浴帘，产品资料、竞品表、评论、成本表都在这，帮我走一遍上新前的准备。</code>（上传对应文件）</li><li><strong>Codex</strong>（运营总控自动编排）：竞品分析 → 评论洞察 → 利润测算 → 关键词词库 → Listing 文案草稿，最后汇总一页：</li></ul>
+<blockquote><p>定价建议、目标 ACOS、主打卖点、差异化机会、待确认事实清单。</p></blockquote>
+<ul><li><strong>你</strong>：确认事实 → 让运营在后台填写文案 → 上架后再用广告和日报技能持续跟踪。</li></ul>
+<hr>
+<h2 id="九常见问题">九、常见问题</h2>
+<table><thead><tr><th>问题</th><th>答案</th></tr></thead><tbody><tr><td>我不会技术，能自己用吗？</td><td>能。装的时候让 Codex 帮你装（只做一次），以后就是「拖文件、说一句话、看结论」。</td></tr><tr><td>装好了但 Codex 里看不到技能？</td><td>① 重启 Codex；② 确认 40 个 <code>amazon-...</code> 文件夹是<strong>直接</strong>放在 <code>~/.agents/skills/</code> 下（不是多套了一层文件夹）；③ 输入 <code>/skills</code> 刷新。</td></tr><tr><td>提示缺 <code>openpyxl</code>？</td><td>直接跟 Codex 说：「帮我安装 openpyxl（3.1 或更高版本）」，装好后再试。</td></tr><tr><td>为什么它不直接帮我改广告 / 改价 / 下单？</td><td>这是有意设计：本批技能只做「上传分析」，所有建议都要人工确认后在后台执行，避免误操作。</td></tr><tr><td>数字和后台对不上？</td><td>先核对三件事：日期范围、归因窗口（7 天还是 14 天）、是否含退款/税费。报告开头的「口径与假设」会写明。</td></tr><tr><td>上传什么格式？</td><td><code>.xlsx</code> 或 <code>.csv</code> 都行，中文、英文表头都支持（常见列名能自动识别）。</td></tr><tr><td>多个店铺 / 多个站点怎么办？</td><td>按站点和币种拆开，一个文件一种货币，分别分析后再汇总。</td></tr><tr><td>为什么竞价建议是百分比，不是具体出价？</td><td>搜索词报告里没有后台真实出价，只能按平均 CPC 给相对幅度（10%–15%）；提供「当前竞价」列的竞价技能会给具体建议价。</td></tr><tr><td>一次分析要多久？</td><td>通常几十秒到几分钟，取决于表格行数。</td></tr><tr><td>数据安全吗？</td><td>文件只在你和 Codex 的对话中处理。若使用云端 Codex，内容会发送给模型服务商用于本次分析，请按公司规定处理敏感数据，不要上传买家姓名、地址等个人信息。领星 MCP 密钥只保存在本地配置。</td></tr><tr><td>以后有新技能怎么办？</td><td>目前全量 40 个（第一批 12 + 第二批 28）。拿到新的技能文件夹，同样复制到 <code>~/.agents/skills/</code> 即可。</td></tr><tr><td>怎么更新或删除？</td><td>更新：用新文件夹覆盖 <code>~/.agents/skills/</code> 里的同名目录；删除：直接删掉对应文件夹。</td></tr></tbody></table>
+<hr>
+<h2 id="十一页速查卡可截图保存">十、一页速查卡（可截图保存）</h2>
+<table><thead><tr><th>我遇到什么</th><th>上传什么</th><th>这样说</th></tr></thead><tbody><tr><td>不知道先干嘛</td><td>手头报表</td><td>「帮我看看今天该做什么」</td></tr><tr><td>每天看数</td><td>每日数据</td><td>「出一份日报，列异常和今日待办」</td></tr><tr><td>广告复盘</td><td>搜索词报告</td><td>「分析搜索词报告，该否定/拓词/调价哪些」</td></tr><tr><td>调竞价预算</td><td>关键词表现表</td><td>「按目标 ACOS 20% 给竞价和预算建议」</td></tr><tr><td>这个产品赚不赚</td><td>成本表</td><td>「算利润、盈亏平衡 ACOS、最高 CPC」</td></tr><tr><td>销量掉了</td><td>每日销售数据</td><td>「最近 7 天销量下滑，帮我找原因」</td></tr><tr><td>要不要补货</td><td>库存 + 销量表</td><td>「哪些该补货、补多少、什么时候下单」</td></tr><tr><td>拓词建库</td><td>关键词表</td><td>「合并成关键词库，分拓词和否词候选」</td></tr><tr><td>看竞品</td><td>竞品表</td><td>「竞品分析和差异化机会」</td></tr><tr><td>看评论</td><td>评论/退货导出</td><td>「提炼差评痛点和好评卖点」</td></tr><tr><td>检查链接</td><td>现有 Listing</td><td>「诊断 Listing，最该先改哪 3 项」</td></tr><tr><td>写新文案</td><td>产品资料</td><td>「写一版 Listing 并做合规检查」</td></tr></tbody></table>
+<hr>
+<h2 id="十一小词典看不懂的词查这里">十一、小词典：看不懂的词查这里</h2>
+<table><thead><tr><th>词</th><th>大白话解释</th></tr></thead><tbody><tr><td>ACOS</td><td>广告花费 ÷ 广告销售额。花 100 元广告费换来 400 元销售额，ACOS 就是 25%。越低越省。</td></tr><tr><td>盈亏平衡 ACOS</td><td>广告费最多能吃到什么程度的临界点；超过它，广告就亏钱。</td></tr><tr><td>目标 ACOS</td><td>你希望把 ACOS 控制在多少。通常要低于盈亏平衡 ACOS 才有利润。</td></tr><tr><td>CPC</td><td>每次点击花多少钱。</td></tr><tr><td>CVR（转化率）</td><td>100 个人点进来，几个人下单。</td></tr><tr><td>AOV（客单价）</td><td>每笔订单平均多少钱。</td></tr><tr><td>ROAS</td><td>广告投入产出比，= 1 ÷ ACOS（ACOS 25% 就是 ROAS 4）。</td></tr><tr><td>VOC</td><td>从评论里听到的用户心声（Voice of Customer）。</td></tr><tr><td>ASIN / SKU</td><td>亚马逊给每个商品的编号 / 你自己给货的编号。</td></tr><tr><td>FBA</td><td>亚马逊仓储配送。</td></tr><tr><td>MOQ</td><td>供应商最小起订量。</td></tr><tr><td>否定词</td><td>花了钱但不出单也不相关的搜索词；加入「否定」后不再为它花钱。</td></tr><tr><td>拓词</td><td>搜索词里出过单、表现好的词，单独拿出来精准投放。</td></tr><tr><td>P0 / P1 / P2</td><td>优先级：P0 今天做，P1 本周做，P2 先观察。</td></tr></tbody></table>
+<hr>
+<h2 id="附文件位置一览">附：文件位置一览</h2>
+<ul><li><strong>技能安装位置</strong>：<code>~/.agents/skills/amazon-*/</code>（共 40 个）</li><li><strong>每个技能的输入模板</strong>：<code>~/.agents/skills/amazon-*/templates/</code></li><li><strong>详细部署说明</strong>（技术同事看）：包内 <code>DEPLOY_CODEX.md</code>、<code>DEPLOY_LINGXING.md</code>、<code>README.md</code></li><li><strong>本手册</strong>：包内 <code>USER_GUIDE.md</code>（这份文档的 Markdown 版）</li><li><strong>安装包</strong>：<code>amazon-ops-skills-first-batch.zip</code></li></ul>
+</main>
+</body>
+</html>

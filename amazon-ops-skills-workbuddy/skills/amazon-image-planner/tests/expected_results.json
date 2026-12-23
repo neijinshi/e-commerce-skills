@@ -1,0 +1,48 @@
+{
+  "_test": {
+    "script": "image_planner.py",
+    "args": [
+      "--input",
+      "{HERE}/sample_facts.csv",
+      "--outdir",
+      "{OUT}",
+      "--shots",
+      "7"
+    ],
+    "json": "image_plan.json"
+  },
+  "checks": [
+    {
+      "path": "summary.product_count",
+      "value": 1
+    },
+    {
+      "path": "summary.image_slot_count",
+      "value": 8
+    },
+    {
+      "path": "summary.keyword_count",
+      "value": 4
+    },
+    {
+      "path": "plans.0.slots.0.type",
+      "value": "主图"
+    },
+    {
+      "path": "plans.0.slots.1.type",
+      "value": "场景图"
+    },
+    {
+      "path": "plans.0.slots.2.type",
+      "value": "尺寸规格图"
+    },
+    {
+      "path": "plans.0.keyword_map.3.image_type",
+      "value": "尺寸图"
+    },
+    {
+      "path": "summary.main_checklist_count",
+      "value": 6
+    }
+  ]
+}

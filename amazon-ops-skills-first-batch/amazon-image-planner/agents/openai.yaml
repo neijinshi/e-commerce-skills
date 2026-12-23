@@ -1,0 +1,6 @@
+interface:
+  display_name: "主图副图策划"
+  short_description: "按亚马逊图片规则生成主图合规要求 + 副图 7 张分镜 + 设计需求单"
+  default_prompt: "帮我给这个产品做一套主图副图策划，包括每张图拍什么、写什么文案。"
+policy:
+  allow_implicit_invocation: true

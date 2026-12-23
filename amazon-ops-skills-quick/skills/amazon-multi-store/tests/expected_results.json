@@ -1,0 +1,71 @@
+{
+  "_test": {
+    "script": "multi_store.py",
+    "args": [
+      "--input",
+      "{HERE}/sample_multi.csv",
+      "--outdir",
+      "{OUT}"
+    ],
+    "json": "multi_store.json"
+  },
+  "checks": [
+    {
+      "path": "summary.store_count",
+      "value": 2
+    },
+    {
+      "path": "summary.product_count",
+      "value": 8
+    },
+    {
+      "path": "summary.total_sales",
+      "value": 109749.28,
+      "tol": 0.05
+    },
+    {
+      "path": "summary.total_profit",
+      "value": 24100.0,
+      "tol": 0.01
+    },
+    {
+      "path": "summary.overall_margin",
+      "value": 0.2196,
+      "tol": 0.001
+    },
+    {
+      "path": "summary.top_store",
+      "value": "US"
+    },
+    {
+      "path": "summary.top_store_share",
+      "value": 0.7084,
+      "tol": 0.001
+    },
+    {
+      "path": "summary.top_product",
+      "value": "Waffle Shower Curtain"
+    },
+    {
+      "path": "summary.top_product_share",
+      "value": 0.2929,
+      "tol": 0.001
+    },
+    {
+      "path": "summary.quadrant_counts.明星（加码）",
+      "value": 2
+    },
+    {
+      "path": "summary.quadrant_counts.淘汰/观察",
+      "value": 2
+    },
+    {
+      "path": "summary.concentration_flags",
+      "contains": "单一店铺占比 71%（>70% 依赖风险）"
+    },
+    {
+      "path": "actions.0.scope",
+      "value": "US|B0AAA"
+    }
+  ]
+}

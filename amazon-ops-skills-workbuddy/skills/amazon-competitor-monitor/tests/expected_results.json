@@ -1,0 +1,40 @@
+{
+  "_test": {
+    "script": "competitor_monitor.py",
+    "args": [
+      "--input",
+      "{HERE}/sample_current.csv",
+      "--previous",
+      "{HERE}/sample_previous.csv",
+      "--outdir",
+      "{OUT}"
+    ],
+    "json": "competitor_monitor.json"
+  },
+  "checks": [
+    {
+      "path": "summary.compared_count",
+      "value": 7
+    },
+    {
+      "path": "summary.matched_count",
+      "value": 6
+    },
+    {
+      "path": "summary.changed_asin_count",
+      "value": 3
+    },
+    {
+      "path": "summary.event_count",
+      "value": 10
+    },
+    {
+      "path": "summary.top_event.asin",
+      "value": "B006"
+    },
+    {
+      "path": "summary.top_event.type",
+      "value": "月销变化"
+    }
+  ]
+}

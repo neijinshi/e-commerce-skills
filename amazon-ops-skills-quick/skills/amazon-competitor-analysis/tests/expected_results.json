@@ -1,0 +1,18 @@
+{
+  "summary": {
+    "competitor_count": 6,
+    "has_own": true,
+    "price_median": 29.99,
+    "own_price": 29.99,
+    "own_price_index": 0.0,
+    "median_reviews": 850.0,
+    "own_reviews": 120,
+    "review_gap": 730.0,
+    "top3_median_reviews": 2500.0,
+    "top3_sales_share": 0.6952380952380952,
+    "own_sales_share": 0.05714285714285714,
+    "opportunity_count": 2
+  },
+  "top3": ["B0C1", "B0C4", "B0C2"],
+  "opportunities": ["quick dry", "no liner needed"]
+}

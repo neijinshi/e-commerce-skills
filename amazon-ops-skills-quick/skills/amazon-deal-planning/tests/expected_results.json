@@ -1,0 +1,90 @@
+{
+  "_test": {
+    "script": "deal_planning.py",
+    "args": [
+      "--input",
+      "{HERE}/sample_deals.csv",
+      "--event-date",
+      "2026-07-15",
+      "--today",
+      "2026-06-20",
+      "--outdir",
+      "{OUT}"
+    ],
+    "json": "deal_planning.json"
+  },
+  "checks": [
+    {
+      "path": "summary.sku_count",
+      "value": 3
+    },
+    {
+      "path": "summary.event_date",
+      "value": "2026-07-15"
+    },
+    {
+      "path": "summary.prep_order_date",
+      "value": "2026-06-15"
+    },
+    {
+      "path": "summary.latest_order_date",
+      "value": "2026-05-16"
+    },
+    {
+      "path": "summary.total_forecast_units",
+      "value": 408.0,
+      "tol": 0.1
+    },
+    {
+      "path": "summary.total_stock_gap",
+      "value": 22.0,
+      "tol": 0.1
+    },
+    {
+      "path": "summary.skus_with_gap",
+      "contains": "SKU-C"
+    },
+    {
+      "path": "summary.total_deal_profit",
+      "value": 576.05,
+      "tol": 0.05
+    },
+    {
+      "path": "summary.total_baseline_profit",
+      "value": 911.36,
+      "tol": 0.05
+    },
+    {
+      "path": "summary.total_profit_delta",
+      "value": -335.33,
+      "tol": 0.05
+    },
+    {
+      "path": "summary.p0_count",
+      "value": 2
+    },
+    {
+      "path": "skus.0.deal_price",
+      "value": 25.49,
+      "tol": 0.01
+    },
+    {
+      "path": "skus.0.profit_delta",
+      "value": 335.22,
+      "tol": 0.05
+    },
+    {
+      "path": "skus.2.stock_gap",
+      "value": 22.0,
+      "tol": 0.1
+    },
+    {
+      "path": "timeline.0.date",
+      "value": "2026-06-15"
+    },
+    {
+      "path": "timeline.6.day",
+      "value": "T0"
+    }
+  ]
+}

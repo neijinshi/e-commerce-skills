@@ -1,0 +1,3 @@
+period,sku,asin,product_name,units,sales,sessions,ad_spend,ad_sales,price,rating,reviews,fba_available,launch_date,margin
+2026-09,SKU-A,B0A,Waffle Shower Curtain,420,12595.8,12000,1100,3800,29.99,4.5,800,1500,2024-03-01,0.32
+2026-10,SKU-A,B0A,Waffle Shower Curtain,450,13495.5,12600,1150,4000,29.99,4.5,820,1600,2024-03-01,0.33

@@ -1,0 +1,6 @@
+interface:
+  display_name: "竞品深度分析"
+  short_description: "竞品价格/评论/销量/卖点对比矩阵与差异化机会"
+  default_prompt: "分析这些竞品 ASIN，和我们的产品做对比，找出差异化机会。"
+policy:
+  allow_implicit_invocation: true

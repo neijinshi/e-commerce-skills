@@ -1,0 +1,6 @@
+interface:
+  display_name: "Listing 诊断优化"
+  short_description: "A9+COSMO+Alexa智能导购三维体检：主副标题/关键词/语义/问答"
+  default_prompt: "诊断这份 Listing（A9 + COSMO + Alexa for Shopping），逐项列出问题和修改建议。"
+policy:
+  allow_implicit_invocation: true

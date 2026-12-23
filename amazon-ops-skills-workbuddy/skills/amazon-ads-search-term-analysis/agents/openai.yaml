@@ -1,0 +1,6 @@
+interface:
+  display_name: "Amazon 广告搜索词报告分析"
+  short_description: "搜索词报告诊断：否定词、拓词收割、竞价与预算优化"
+  default_prompt: "分析我上传的亚马逊广告搜索词报告，输出诊断报告和优化执行清单。"
+policy:
+  allow_implicit_invocation: true

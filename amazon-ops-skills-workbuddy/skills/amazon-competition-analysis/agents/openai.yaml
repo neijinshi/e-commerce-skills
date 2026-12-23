@@ -1,0 +1,6 @@
+interface:
+  display_name: "市场竞争分析"
+  short_description: "竞争集中度 CR3/CR5/HHI、评论门槛、价格战与进入难度评分"
+  default_prompt: "帮我分析这个类目的竞争格局：集中度、评论门槛、价格竞争和进入建议。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "产品生命周期管理"
+  short_description: "按月度趋势给 SKU 划分导入/成长/成熟/衰退/清仓阶段并给分阶段策略"
+  default_prompt: "帮我看看这些产品各自处在生命周期的什么阶段，分别该怎么运营。"
+policy:
+  allow_implicit_invocation: true

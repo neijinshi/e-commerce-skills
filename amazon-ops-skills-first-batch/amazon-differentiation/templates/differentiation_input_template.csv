@@ -1,0 +1,4 @@
+asin,brand,price,rating,reviews,monthly_revenue,is_own,material,hookless,mold_resistant,machine_washable,xl_size,pockets
+OWN001,OurBrand,29.99,4.3,120,6000,1,waffle,1,1,1,0,0
+B001,BrandA,29.99,4.5,1200,11996,0,waffle,0,0,0,0,0
+B002,BrandB,24.99,4.3,1500,12495,0,polyester,0,1,1,0,0

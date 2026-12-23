@@ -1,0 +1,27 @@
+{
+  "summary": {
+    "keyword_count": 13,
+    "opportunity_count": 6,
+    "unrelated_count": 1,
+    "competitor_brand_count": 1
+  },
+  "categories": {
+    "shower curtain": "核心大词",
+    "waffle shower curtain": "属性词",
+    "cream shower curtain": "属性词",
+    "shower curtain hookless": "功能词",
+    "shower curtain for bathroom": "精准长尾",
+    "shower curtain rod": "无关词",
+    "white shower curtain 72x72": "属性词",
+    "shower curtain for kids": "人群词",
+    "shower curtain mold": "痛点词",
+    "hotel shower curtain": "场景词",
+    "boho shower curtain": "属性词",
+    "extra long shower curtain": "属性词",
+    "brandx shower curtain": "竞品品牌词"
+  },
+  "merged": {
+    "waffle shower curtain": {"orders": 12, "spend": 72, "sales": 480}
+  },
+  "opportunities": ["shower curtain", "waffle shower curtain", "cream shower curtain", "shower curtain hookless", "white shower curtain 72x72", "boho shower curtain"]
+}

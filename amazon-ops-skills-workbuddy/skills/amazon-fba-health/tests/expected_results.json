@@ -1,0 +1,71 @@
+{
+  "_test": {
+    "script": "fba_health.py",
+    "args": [
+      "--input",
+      "{HERE}/sample_fba.csv",
+      "--today",
+      "2026-12-17",
+      "--outdir",
+      "{OUT}",
+      "--target-days",
+      "45",
+      "--lead-time",
+      "45"
+    ],
+    "json": "fba_health.json"
+  },
+  "checks": [
+    {
+      "path": "summary.sku_count",
+      "value": 6
+    },
+    {
+      "path": "summary.status_counts.库龄风险",
+      "value": 3
+    },
+    {
+      "path": "summary.status_counts.库存偏低",
+      "value": 1
+    },
+    {
+      "path": "summary.status_counts.滞销/无销量",
+      "value": 1
+    },
+    {
+      "path": "summary.status_counts.健康",
+      "value": 1
+    },
+    {
+      "path": "summary.aged_risk_count",
+      "value": 3
+    },
+    {
+      "path": "summary.healthy_count",
+      "value": 1
+    },
+    {
+      "path": "summary.total_aged_units",
+      "value": 580.0,
+      "tol": 0.1
+    },
+    {
+      "path": "summary.est_ltsf_total",
+      "value": 275.0,
+      "tol": 0.01
+    },
+    {
+      "path": "summary.avg_ipi_est",
+      "value": 63.1,
+      "tol": 0.2
+    },
+    {
+      "path": "summary.top_priority",
+      "value": "SKU-C"
+    },
+    {
+      "path": "summary.top_status",
+      "value": "库存偏低"
+    }
+  ]
+}

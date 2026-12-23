@@ -1,0 +1,4 @@
+asin,product_name,brand,price,monthly_sales,monthly_revenue,prev_month_revenue,rating,reviews,launch_date,bsr
+B001,Waffle Shower Curtain White 72x72,BrandA,29.99,400,11996,11000,4.5,1200,2023-03-01,120
+B002,Linen Shower Curtain Beige,BrandB,24.99,500,12495,12000,4.3,1500,2022-01-15,85
+B003,Extra Long Shower Curtain 84 inch,BrandC,39.99,100,3999,3900,4.1,150,2024-02-01,540

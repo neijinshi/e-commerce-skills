@@ -1,0 +1,6 @@
+{
+  "meta": {"rows": 6, "terms": 6, "campaigns": 3},
+  "totals": {"spend": 209.0, "sales": 980.0, "ord": 26.0, "clk": 278.0, "imp": 14600.0},
+  "negative_terms": ["shower curtain liner", "hotel shower curtain", "shower curtain rod"],
+  "harvest_terms": ["waffle shower curtain", "cream shower curtain"]
+}

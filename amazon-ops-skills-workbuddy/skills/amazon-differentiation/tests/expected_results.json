@@ -1,0 +1,62 @@
+{
+  "_test": {
+    "script": "differentiation.py",
+    "args": [
+      "--input",
+      "{HERE}/sample_competitors.csv",
+      "--pain-points",
+      "{HERE}/sample_pain.csv",
+      "--outdir",
+      "{OUT}",
+      "--category",
+      "Shower Curtain"
+    ],
+    "json": "differentiation.json"
+  },
+  "checks": [
+    {
+      "path": "summary.competitor_count",
+      "value": 8
+    },
+    {
+      "path": "summary.has_own",
+      "value": true
+    },
+    {
+      "path": "summary.usp_count",
+      "value": 3
+    },
+    {
+      "path": "summary.unique_usp",
+      "contains": "mold_resistant"
+    },
+    {
+      "path": "summary.unique_usp",
+      "contains": "material=waffle"
+    },
+    {
+      "path": "summary.unique_usp",
+      "contains": "hookless"
+    },
+    {
+      "path": "summary.blank_opportunities",
+      "contains": "xl_size"
+    },
+    {
+      "path": "summary.blank_opportunities",
+      "contains": "material=linen"
+    },
+    {
+      "path": "summary.basic_gap_count",
+      "value": 0
+    },
+    {
+      "path": "summary.saturated",
+      "contains": "machine_washable"
+    },
+    {
+      "path": "pain_points.0.theme",
+      "value": "water leaks through"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+campaign,ad_group,keyword,match_type,impressions,clicks,orders,sales,spend,current_bid,price,daily_budget,sample_days,status
+C1,AG1,shower curtain,EXACT,5000,100,10,500,100,0.80,50,30,7,enabled
+C1,AG1,waffle shower curtain,EXACT,3000,80,12,600,60,0.50,50,30,7,enabled
+C1,AG1,shower curtain liner,EXACT,2000,50,3,90,60,0.80,30,30,7,enabled
+C2,AG2,hotel shower curtain,EXACT,1000,30,0,0,45,0.60,30,50,7,enabled
+C2,AG2,cream shower curtain,EXACT,500,4,1,40,4,0.60,40,50,7,enabled

@@ -1,0 +1,3 @@
+campaign,campaign_type,targeting_type,budget,impressions,clicks,spend,sales,orders,days_active
+SP-Auto-SKU-A-Discovery,SP,auto,25,45000,150,55.00,180.00,6,30
+SP-Exact-SKU-A-Core,SP,manual,60,60000,300,120.00,720.00,24,30

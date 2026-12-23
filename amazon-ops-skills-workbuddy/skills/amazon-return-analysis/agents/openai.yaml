@@ -1,0 +1,6 @@
+interface:
+  display_name: "客诉退货分析"
+  short_description: "退货原因帕累托、SKU 退货率、退款损失、客诉主题与回复话术草稿"
+  default_prompt: "帮我分析退货和客诉数据：主要退货原因、损失多少钱、怎么回复和改进。"
+policy:
+  allow_implicit_invocation: true

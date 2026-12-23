@@ -1,0 +1,6 @@
+interface:
+  display_name: "市场容量分析"
+  short_description: "类目市场规模、价格带、品牌集中度与增长判断"
+  default_prompt: "帮我分析这个类目的市场容量：市场规模、价格带、品牌集中度和增长趋势。"
+policy:
+  allow_implicit_invocation: true

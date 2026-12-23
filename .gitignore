@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.pyc
+/amazon-ops-skills-first-batch.zip
+/amazon-ops-skills-quick.zip
+/amazon-ops-skills-workbuddy.zip

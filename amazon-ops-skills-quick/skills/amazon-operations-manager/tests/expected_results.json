@@ -1,0 +1,26 @@
+{
+  "summary": {
+    "action_count": 5,
+    "today_count": 2,
+    "week_count": 2,
+    "watch_count": 1,
+    "approval_count": 2,
+    "total_expected_impact": 1740.0,
+    "today_impact": 1010.0
+  },
+  "top3_ids": ["A2", "A1", "A5"],
+  "buckets": {
+    "A2": "今日必做",
+    "A1": "今日必做",
+    "A5": "本周",
+    "A4": "本周",
+    "A3": "观察"
+  },
+  "scores": {
+    "A2": 98.0,
+    "A1": 71.6,
+    "A5": 55.0,
+    "A4": 53.6,
+    "A3": 44.7
+  }
+}

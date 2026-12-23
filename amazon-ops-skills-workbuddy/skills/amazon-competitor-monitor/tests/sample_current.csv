@@ -1,0 +1,8 @@
+asin,product_name,brand,price,rating,reviews,bsr,monthly_sales,coupon,a_plus,video
+B001,Waffle Shower Curtain White 72x72,BrandA,27.99,4.5,1250,95,460,10%,1,1
+B002,Linen Shower Curtain Beige,BrandA,34.99,4.4,800,210,250,,1,0
+B003,Shower Curtain White Basic,BrandB,24.99,4.3,1500,85,500,,0,0
+B004,Shower Curtain Clear Liner,BrandB,19.99,4.2,600,310,300,,0,0
+B005,Hotel Shower Curtain White,BrandC,44.99,4.4,310,420,150,5%,1,1
+B006,Shower Curtain with Hooks,BrandC,39.99,4.1,150,540,100,,1,0
+B009,Shower Curtain Liner Cheap,BrandE,13.99,3.9,200,75,620,,0,0

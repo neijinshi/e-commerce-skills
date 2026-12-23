@@ -1,0 +1,6 @@
+interface:
+  display_name: "销量下滑诊断"
+  short_description: "按流量/转化/客单价/广告/价格/库存逐项归因销量下滑"
+  default_prompt: "这个 ASIN 销量下滑了，帮我做归因诊断并给出行动清单。"
+policy:
+  allow_implicit_invocation: true

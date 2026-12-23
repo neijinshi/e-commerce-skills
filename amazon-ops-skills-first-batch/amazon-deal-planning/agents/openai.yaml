@@ -1,0 +1,6 @@
+interface:
+  display_name: "大促运营策划"
+  short_description: "大促倒排时间表、SKU 备货与缺口、活动盈亏、广告预算与风险应对"
+  default_prompt: "帮我做这次大促的作战计划：什么时候做什么、备多少货、广告怎么投。"
+policy:
+  allow_implicit_invocation: true

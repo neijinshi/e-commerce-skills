@@ -1,0 +1,3 @@
+sku,asin,product_name,fba_available,inbound,reserved,unsellable,aged_181_270,aged_271_365,aged_365_plus,units_30,price,cogs,lead_time_days
+SKU-A,B0A,Waffle Shower Curtain,900,400,20,5,40,10,0,450,29.99,8.2,45
+SKU-B,B0B,Linen Shower Curtain,120,0,10,2,30,60,20,120,34.99,11.5,45

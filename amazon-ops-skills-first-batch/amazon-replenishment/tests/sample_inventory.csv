@@ -1,0 +1,4 @@
+sku,asin,product_name,fba_available,fba_inbound,in_transit,purchase_lead_days,shipping_days,receiving_days,safety_stock_days,sales_7,sales_14,sales_30,sales_60,sales_90,moq,pack_size,unit_cost,target_cover_days,stockout_days_30
+SKU-A,B0AAA,Waffle Shower Curtain White,120,0,0,25,30,7,15,70,140,300,600,900,200,50,5.00,90,0
+SKU-B,B0BBB,Linen Shower Curtain Beige,700,200,400,25,30,7,15,70,140,300,600,900,200,50,5.00,90,0
+SKU-C,B0CCC,Waffle Shower Curtain Extra Long,40,0,0,20,25,5,10,21,42,90,180,270,100,20,3.00,60,0

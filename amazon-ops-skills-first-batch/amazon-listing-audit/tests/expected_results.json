@@ -1,0 +1,34 @@
+{
+  "score": 44,
+  "verdict": "需大改",
+  "scores": {"a9": 0, "cosmo": 80, "alexa": 80},
+  "counts": {"高": 7, "中": 7, "低": 8},
+  "main_title_len": 73,
+  "subtitle_len": 121,
+  "title_len": 195,
+  "expected_checks": [
+    "标题促销/绝对化词",
+    "标题重复词",
+    "描述偏短",
+    "五点数量",
+    "五点偏短",
+    "五点无小标题",
+    "Search Terms 超长",
+    "Search Terms 含品牌词",
+    "Search Terms 含 ASIN",
+    "Search Terms 含逗号",
+    "Search Terms 与标题重复",
+    "图片数量不足",
+    "无视频",
+    "无 A+",
+    "价格高于竞品中位",
+    "评论数偏少",
+    "疑似违规词",
+    "未按主/副标题拆分"
+  ],
+  "expected_dimensions": {
+    "A9": 18,
+    "COSMO": 2,
+    "Alexa导购": 2
+  }
+}

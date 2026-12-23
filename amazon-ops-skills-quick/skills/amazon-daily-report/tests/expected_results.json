@@ -1,0 +1,19 @@
+{
+  "summary": {
+    "report_date": "2026-12-13",
+    "asin_count": 3,
+    "anomaly_count": 6,
+    "total_sales": 430.0,
+    "base_sales": 550.0,
+    "sales_change": -0.21818181818181817
+  },
+  "top_anomaly": {"asin": "B0BBB", "type": "库存不足", "impact": 690.0},
+  "anomaly_keys": [
+    ["B0BBB", "库存不足"],
+    ["B0AAA", "销售额下降"],
+    ["B0AAA", "会话数下降"],
+    ["B0AAA", "退款率升高"],
+    ["B0AAA", "ACOS 升高"],
+    ["B0BBB", "评分下降"]
+  ]
+}

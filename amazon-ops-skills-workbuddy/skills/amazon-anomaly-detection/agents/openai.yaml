@@ -1,0 +1,6 @@
+interface:
+  display_name: "经营异常诊断"
+  short_description: "时序稳健统计识别销量/流量/转化/价格/评分/库存异常，估算影响并给归因假设"
+  default_prompt: "帮我检查这份每日经营数据里有哪些异常，原因可能是什么。"
+policy:
+  allow_implicit_invocation: true

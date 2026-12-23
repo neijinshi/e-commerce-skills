@@ -1,0 +1,6 @@
+interface:
+  display_name: "广告竞价与预算优化"
+  short_description: "按目标ACOS×转化率算目标CPC，给出竞价与预算调整表"
+  default_prompt: "根据这份关键词表现和目标 ACOS，给出竞价与预算调整建议。"
+policy:
+  allow_implicit_invocation: true

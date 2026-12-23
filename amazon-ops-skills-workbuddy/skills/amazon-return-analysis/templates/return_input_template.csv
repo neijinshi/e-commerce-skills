@@ -1,0 +1,3 @@
+order_id,sku,asin,return_date,quantity,refund_amount,reason,condition,buyer_comment
+112-0001,SKU-A,B0AAA,2026-11-05,1,29.99,Too short for my shower,unsellable,It was way shorter than the size chart said
+112-0002,SKU-B,B0BBB,2026-11-08,1,34.99,Water leaks through,unsellable,Water leaks through the fabric every time

@@ -1,0 +1,6 @@
+interface:
+  display_name: "产品利润测算"
+  short_description: "单品利润、盈亏平衡ACOS、目标ACOS、最高CPC与保本价"
+  default_prompt: "帮我测算这些 SKU 的单品利润、盈亏平衡 ACOS 和最高 CPC。"
+policy:
+  allow_implicit_invocation: true

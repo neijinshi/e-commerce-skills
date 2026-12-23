@@ -1,0 +1,6 @@
+interface:
+  display_name: "定价策略分析"
+  short_description: "成本底线+目标利润+竞品价位带，输出定价区间、价格梯度模拟与调价建议"
+  default_prompt: "帮我给这些产品做定价分析：最低价、建议价、和竞品比高还是低。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,13 @@
+asin,product_name,brand,price,monthly_sales,monthly_revenue,reviews,rating,launch_date,bsr
+B001,Waffle Shower Curtain White 72x72,BrandA,29.99,400,11996,1200,4.5,2023-03-01,120
+B002,Linen Shower Curtain Beige,BrandA,34.99,250,8747.5,800,4.4,2023-06-01,210
+B003,Shower Curtain White Basic,BrandB,24.99,500,12495,1500,4.3,2022-01-15,85
+B004,Shower Curtain Clear Liner,BrandB,19.99,300,5997,600,4.2,2022-09-10,310
+B005,Hotel Shower Curtain White,BrandC,44.99,150,6748.5,300,4.6,2024-02-01,420
+B006,Shower Curtain with Hooks,BrandC,39.99,100,3999,150,4.1,2025-09-01,540
+B007,Boho Shower Curtain Set,BrandD,54.99,120,6598.8,450,4.7,2023-08-01,380
+B008,Shower Curtain for Kids,BrandD,49.99,80,3999.2,90,4.0,2026-03-15,720
+B009,Shower Curtain Liner Cheap,BrandE,14.99,600,8994,200,3.9,2024-05-20,60
+B010,Shower Curtain Black Modern,BrandF,27.99,180,5038.2,60,4.35,2026-08-01,890
+B011,Shower Curtain Farmhouse,BrandF,32.99,120,3958.8,45,4.25,2026-05-01,950
+B012,Shower Curtain Fabric White,BrandG,27.99,200,5598,700,4.3,2023-11-01,280

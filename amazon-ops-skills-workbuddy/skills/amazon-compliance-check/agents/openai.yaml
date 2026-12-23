@@ -1,0 +1,6 @@
+interface:
+  display_name: "合规风险检查"
+  short_description: "扫描 Listing 文案/图片说明中的违禁词、侵权词、联系方式、夸大宣传与格式违规"
+  default_prompt: "帮我检查这些 Listing 有没有合规风险：违禁词、侵权、夸大宣传、格式问题。"
+policy:
+  allow_implicit_invocation: true

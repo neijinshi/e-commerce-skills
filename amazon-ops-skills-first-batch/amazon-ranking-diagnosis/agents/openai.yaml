@@ -1,0 +1,6 @@
+interface:
+  display_name: "关键词排名诊断"
+  short_description: "关键词排名变化、首页/掉出首页识别、流量损失估算与优化动作"
+  default_prompt: "帮我诊断这些关键词的排名变化，哪些掉出首页了、该怎么优化。"
+policy:
+  allow_implicit_invocation: true

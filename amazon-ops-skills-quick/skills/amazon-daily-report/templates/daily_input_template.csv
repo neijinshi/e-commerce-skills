@@ -1,0 +1,28 @@
+date,asin,sku,product_name,sessions,orders,units,sales,ad_spend,ad_sales,refund_amount,fba_available,price,rating
+2026-12-05,B0AAA,SKU-A,Waffle Shower Curtain White,300,9,10,300,30,120,0,200,30,4.5
+2026-12-05,B0BBB,SKU-B,Linen Shower Curtain Beige,100,5,5,150,10,50,0,15,30,4.5
+2026-12-05,B0CCC,SKU-C,Waffle Shower Curtain Extra Long,80,4,4,100,8,40,0,100,25,4.4
+2026-12-06,B0AAA,SKU-A,Waffle Shower Curtain White,300,9,10,300,30,120,0,200,30,4.5
+2026-12-06,B0BBB,SKU-B,Linen Shower Curtain Beige,100,5,5,150,10,50,0,15,30,4.5
+2026-12-06,B0CCC,SKU-C,Waffle Shower Curtain Extra Long,80,4,4,100,8,40,0,100,25,4.4
+2026-12-07,B0AAA,SKU-A,Waffle Shower Curtain White,300,9,10,300,30,120,0,200,30,4.5
+2026-12-07,B0BBB,SKU-B,Linen Shower Curtain Beige,100,5,5,150,10,50,0,15,30,4.5
+2026-12-07,B0CCC,SKU-C,Waffle Shower Curtain Extra Long,80,4,4,100,8,40,0,100,25,4.4
+2026-12-08,B0AAA,SKU-A,Waffle Shower Curtain White,300,9,10,300,30,120,0,200,30,4.5
+2026-12-08,B0BBB,SKU-B,Linen Shower Curtain Beige,100,5,5,150,10,50,0,15,30,4.5
+2026-12-08,B0CCC,SKU-C,Waffle Shower Curtain Extra Long,80,4,4,100,8,40,0,100,25,4.4
+2026-12-09,B0AAA,SKU-A,Waffle Shower Curtain White,300,9,10,300,30,120,0,200,30,4.5
+2026-12-09,B0BBB,SKU-B,Linen Shower Curtain Beige,100,5,5,150,10,50,0,15,30,4.5
+2026-12-09,B0CCC,SKU-C,Waffle Shower Curtain Extra Long,80,4,4,100,8,40,0,100,25,4.4
+2026-12-10,B0AAA,SKU-A,Waffle Shower Curtain White,300,9,10,300,30,120,0,200,30,4.5
+2026-12-10,B0BBB,SKU-B,Linen Shower Curtain Beige,100,5,5,150,10,50,0,15,30,4.5
+2026-12-10,B0CCC,SKU-C,Waffle Shower Curtain Extra Long,80,4,4,100,8,40,0,100,25,4.4
+2026-12-11,B0AAA,SKU-A,Waffle Shower Curtain White,300,9,10,300,30,120,0,200,30,4.5
+2026-12-11,B0BBB,SKU-B,Linen Shower Curtain Beige,100,5,5,150,10,50,0,15,30,4.5
+2026-12-11,B0CCC,SKU-C,Waffle Shower Curtain Extra Long,80,4,4,100,8,40,0,100,25,4.4
+2026-12-12,B0AAA,SKU-A,Waffle Shower Curtain White,300,9,10,300,30,120,0,200,30,4.5
+2026-12-12,B0BBB,SKU-B,Linen Shower Curtain Beige,100,5,5,150,10,50,0,15,30,4.5
+2026-12-12,B0CCC,SKU-C,Waffle Shower Curtain Extra Long,80,4,4,100,8,40,0,100,25,4.4
+2026-12-13,B0AAA,SKU-A,Waffle Shower Curtain White,180,6,6,180,30,60,60,150,30,4.5
+2026-12-13,B0BBB,SKU-B,Linen Shower Curtain Beige,100,5,5,150,10,50,0,12,30,4.2
+2026-12-13,B0CCC,SKU-C,Waffle Shower Curtain Extra Long,80,4,4,100,8,40,0,100,25,4.4

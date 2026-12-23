@@ -1,0 +1,3 @@
+date,asin,sku,product_name,sessions,orders,units,sales,ad_spend,ad_sales,ad_orders,refund_amount
+2026-11-01,B0AAA,SKU-A,Waffle Shower Curtain,400,40,40,1199.6,120,360,12,0
+2026-11-02,B0AAA,SKU-A,Waffle Shower Curtain,420,44,44,1319.56,125,380,13,29.99

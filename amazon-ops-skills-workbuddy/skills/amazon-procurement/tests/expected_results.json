@@ -1,0 +1,76 @@
+{
+  "_test": {
+    "script": "procurement.py",
+    "args": [
+      "--input",
+      "{HERE}/sample_procurement.csv",
+      "--today",
+      "2026-12-17",
+      "--cash-budget",
+      "30000",
+      "--outdir",
+      "{OUT}"
+    ],
+    "json": "procurement.json"
+  },
+  "checks": [
+    {
+      "path": "summary.sku_count",
+      "value": 5
+    },
+    {
+      "path": "summary.order_count",
+      "value": 4
+    },
+    {
+      "path": "summary.total_order_amount",
+      "value": 14110.0,
+      "tol": 0.01
+    },
+    {
+      "path": "summary.total_landed_cost",
+      "value": 17490.0,
+      "tol": 0.01
+    },
+    {
+      "path": "summary.cash_budget",
+      "value": 30000.0,
+      "tol": 0.01
+    },
+    {
+      "path": "summary.funded_amount",
+      "value": 14110.0,
+      "tol": 0.01
+    },
+    {
+      "path": "summary.cash_gap",
+      "value": 0.0,
+      "tol": 0.01
+    },
+    {
+      "path": "summary.cash_needed_now",
+      "value": 4395.0,
+      "tol": 0.01
+    },
+    {
+      "path": "summary.p0_orders",
+      "contains": "SKU-B"
+    },
+    {
+      "path": "summary.p0_orders",
+      "contains": "SKU-C"
+    },
+    {
+      "path": "summary.p1_orders",
+      "contains": "SKU-F"
+    },
+    {
+      "path": "summary.top_order",
+      "value": "SKU-C"
+    },
+    {
+      "path": "summary.months",
+      "contains": "2027-01"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "广告否词拓词"
+  short_description: "从搜索词报告产出否定精准/词组清单、拓词收割清单与词根浪费分析"
+  default_prompt: "帮我从这份搜索词报告里整理否词和拓词清单。"
+policy:
+  allow_implicit_invocation: true

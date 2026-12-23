@@ -1,0 +1,89 @@
+{
+  "_test": {
+    "script": "return_analysis.py",
+    "args": [
+      "--input",
+      "{HERE}/sample_returns.csv",
+      "--sales",
+      "{HERE}/sample_sales.csv",
+      "--complaints",
+      "{HERE}/sample_complaints.csv",
+      "--outdir",
+      "{OUT}"
+    ],
+    "json": "return_analysis.json"
+  },
+  "checks": [
+    {
+      "path": "summary.return_records",
+      "value": 12
+    },
+    {
+      "path": "summary.return_units",
+      "value": 13.0,
+      "tol": 0.01
+    },
+    {
+      "path": "summary.refund_total",
+      "value": 429.87,
+      "tol": 0.01
+    },
+    {
+      "path": "summary.total_loss",
+      "value": 494.87,
+      "tol": 0.01
+    },
+    {
+      "path": "summary.reason_count",
+      "value": 8
+    },
+    {
+      "path": "summary.top_reason.reason",
+      "value": "Water leaks through"
+    },
+    {
+      "path": "summary.top_reason.refund",
+      "value": 174.95,
+      "tol": 0.01
+    },
+    {
+      "path": "summary.top_reason.share",
+      "value": 0.407,
+      "tol": 0.001
+    },
+    {
+      "path": "summary.top_root_cause.root_cause",
+      "value": "质量/做工"
+    },
+    {
+      "path": "summary.top_sku_by_refund",
+      "value": "SKU-B"
+    },
+    {
+      "path": "summary.overall_return_rate",
+      "value": 0.0111,
+      "tol": 0.001
+    },
+    {
+      "path": "summary.high_return_rate_skus",
+      "contains": "SKU-B"
+    },
+    {
+      "path": "summary.top_complaint_theme",
+      "value": "漏水/不防水"
+    },
+    {
+      "path": "reasons.0.pareto_core",
+      "value": true
+    },
+    {
+      "path": "skus.0.return_rate",
+      "value": 0.0583,
+      "tol": 0.001
+    },
+    {
+      "path": "skus.0.high_return_rate",
+      "value": true
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+sku,product_name,price,cogs,freight,packaging,fba_fee,referral_rate,target_margin,competitor_min_price,competitor_avg_price,competitor_max_price,monthly_sales
+SKU-A,Waffle Shower Curtain,29.99,8.2,2.0,0.6,5.2,0.15,0.15,19.99,27.5,44.99,400
+SKU-B,Linen Shower Curtain,34.99,11.5,2.8,0.8,6.0,0.15,0.15,24.99,31.0,49.99,250
+SKU-C,Extra Long Shower Curtain,39.99,12.0,3.0,0.9,6.2,0.15,0.15,29.99,37.0,54.99,150
+SKU-D,Shower Curtain Liner Cheap,14.99,6.5,1.5,0.4,4.2,0.15,0.15,9.99,13.5,19.99,600

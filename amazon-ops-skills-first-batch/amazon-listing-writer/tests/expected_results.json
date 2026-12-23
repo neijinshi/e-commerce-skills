@@ -1,0 +1,12 @@
+{
+  "main_title_len": 72,
+  "subtitle_len": 125,
+  "title_len": 200,
+  "bullet_count": 5,
+  "description_len": 430,
+  "search_terms_bytes": 37,
+  "high_check_count": 0,
+  "low_check_count": 4,
+  "title_contains_brand": false,
+  "search_terms_contain_brand": false
+}

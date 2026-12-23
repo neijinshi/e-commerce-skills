@@ -1,0 +1,6 @@
+interface:
+  display_name: "竞品流量反查"
+  short_description: "拆解竞品流量词来源（自然/广告/流量占比），对比自家词库找流量缺口"
+  default_prompt: "帮我反查这些竞品的流量词，找出我们该抢的流量机会。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "智能补货预测"
+  short_description: "按销量趋势、库存、在途、采购/物流周期计算补货量与下单日"
+  default_prompt: "根据这份库存和销量数据，算出哪些 SKU 该补货、补多少、什么时候下单。"
+policy:
+  allow_implicit_invocation: true

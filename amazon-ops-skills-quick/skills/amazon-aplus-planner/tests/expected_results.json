@@ -1,0 +1,46 @@
+{
+  "_test": {
+    "script": "aplus_planner.py",
+    "args": [
+      "--input",
+      "{HERE}/sample_brand.csv",
+      "--outdir",
+      "{OUT}"
+    ],
+    "json": "aplus_plan.json"
+  },
+  "checks": [
+    {
+      "path": "summary.plan_count",
+      "value": 1
+    },
+    {
+      "path": "summary.brand_name",
+      "value": "OurBrand"
+    },
+    {
+      "path": "summary.module_count",
+      "value": 7
+    },
+    {
+      "path": "summary.asset_count",
+      "value": 7
+    },
+    {
+      "path": "summary.banned_hit_count",
+      "value": 0
+    },
+    {
+      "path": "summary.priority_modules",
+      "contains": "品牌故事 Banner"
+    },
+    {
+      "path": "summary.module_types",
+      "contains": "Standard Comparison Chart"
+    },
+    {
+      "path": "plans.0.compliance.4.status",
+      "value": "通过（需核对证书真实）"
+    }
+  ]
+}
